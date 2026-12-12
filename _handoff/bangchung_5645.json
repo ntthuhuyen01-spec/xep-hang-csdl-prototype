@@ -1,130 +1,130 @@
 {
-"1": {
-"0": "Không có tài liệu chứng minh được cung cấp.",
-"1": "Bản dự thảo Khung QTDL (chưa có quyết định ký duyệt chính thức) hoặc văn bản ban hành nhưng không có kế hoạch triển khai cụ thể.",
-"2": "Quyết định ban hành Khung QTDL cấp cơ quan (có chữ ký, đóng dấu); kèm theo danh sách <30% đơn vị trực thuộc có Kế hoạch triển khai nội bộ (được Thủ trưởng đơn vị trực thuộc ký duyệt).",
-"3": "Báo cáo tình hình triển khai (được Lãnh đạo cơ quan hoặc Trưởng Ban chỉ đạo dữ liệu ký phê duyệt, chứng minh 30-69% đơn vị áp dụng thực chất); Sổ tay/Biên bản họp sửa đổi, cập nhật Khung QTDL hàng năm.",
-"4": "Biên bản Báo cáo kiểm tra, giám sát định kỳ tình hình tuân thủ Khung QTDL tại phần lớn các đơn vị trực thuộc (từ 70% đến dưới 100% tổng số đơn vị). Báo cáo cần có phụ lục chi tiết kết quả từng đơn vị do tổ kiểm tra chuyên trách ký xác nhận. Ngoài ra, phải có Biên bản cuộc họp do Lãnh đạo cấp cao trực tiếp chủ trì về công tác quản trị dữ liệu trong năm.",
-"5": "Hình chụp giao diện/Dashboard hệ thống tự động đo lường, theo dõi tỷ lệ tuân thủ Khung QTDL đạt 100% trên toàn cơ quan. Dashboard cần hiển thị trực quan tỷ lệ áp dụng theo thời gian thực (real-time), chức năng drill-down đánh giá từng đơn vị và có log xác nhận của hệ thống. Dashboard điều hành thực tế được Lãnh đạo sử dụng hàng ngày; hoặc văn bản/biên bản chứng minh quyết định điều hành dựa trên phân tích dữ liệu."
-},
-"2": {
-"0": "Không có tài liệu phân công nào.",
-"1": "Quyết định phân công phụ trách hệ thống chung chung (cho Phòng IT) nhưng không gắn với CSDL hoặc tập dữ liệu cụ thể.",
-"2": "Văn bản phân công/chỉ định Data Owner/Steward cho một số ít CSDL cơ bản nhưng chưa thành danh mục quản lý hệ thống.",
-"3": "Ma trận phân công trách nhiệm (RACI) chi tiết bằng văn bản/Excel cho các hệ thống và tập dữ liệu trọng yếu.",
-"4": "Hệ thống văn bản phân quyền toàn diện; Hồ sơ Báo cáo đánh giá định kỳ (tối thiểu 06 tháng/lần) việc thực hiện vai trò của Data Owner và Data Steward.",
-"5": "Hình chụp hệ thống Data Catalog hiển thị rõ vai trò (Owner/Steward) được gán tự động và bắt buộc khi khởi tạo 100% tập dữ liệu mới."
-},
-"3": {
-"0": "Không có tài liệu, chính sách.",
-"1": "Tài liệu hướng dẫn hoặc Phương án thực hiện về tiêu chuẩn dữ liệu nội bộ nhưng chưa được cấp có thẩm quyền ký quyết định ban hành.",
-"2": "Quyết định ban hành tiêu chuẩn đã có, nhưng quá hạn cập nhật (>24 tháng) hoặc không có Tài liệu áp dụng thực tế vào CSDL.",
-"3": "Sổ tay cập nhật chính sách hoặc Biên bản họp định kỳ của Hội đồng/Tổ dữ liệu về việc rà soát, nâng cấp tiêu chuẩn.",
-"4": "Báo cáo kết quả kiểm tra, giám sát tình hình tuân thủ tiêu chuẩn dữ liệu của các đơn vị khi xây dựng phần mềm/CSDL mới.",
-"5": "Hệ thống quản trị (DQ Tool/Catalog) tự động mapping và cảnh báo khi có cấu trúc dữ liệu/trường dữ liệu mới vi phạm chính sách tiêu chuẩn hiện hành."
-},
-"4": {
-"0": "Không có hoạt động đánh giá.",
-"1": "Báo cáo đánh giá hiệu quả thực hiện rải rác, không theo quy chuẩn, tự tổng hợp thủ công qua Word/Excel.",
-"2": "Biểu mẫu báo cáo định kỳ (quý/năm) được ban hành, có số liệu tổng hợp từ các đơn vị báo cáo lên.",
-"3": "Hình ảnh Dashboard/Biểu đồ tổng hợp một số chỉ số đo lường hiệu quả quản trị dữ liệu (vd: Tỷ lệ lấp đầy trường dữ liệu, Tỷ lệ dữ liệu có từ điển mô tả, Số lượng lỗi dữ liệu phát hiện tự động, Tỷ lệ tuân thủ tiêu chuẩn).",
-"4": "Hệ thống tự động xuất Báo cáo đánh giá hiệu quả QTDL theo lịch (tháng/quý) gửi cho Ban lãnh đạo.",
-"5": "Hệ thống tích hợp tính năng cảnh báo (SMS/Email) trực tiếp cho lãnh đạo ngay khi các chỉ số hiệu quả QTDL sụt giảm dưới ngưỡng KPI."
-},
-"5": {
-"0": "Không có báo cáo kiểm soát truy cập.",
-"1": "Báo cáo danh sách tài khoản người dùng trích xuất thủ công, không có thông tin lịch sử thao tác (audit trail).",
-"2": "Biên bản hoặc báo cáo rà soát định kỳ việc cấp, phân quyền và thu hồi quyền truy cập (được Trưởng bộ phận An toàn thông tin hoặc Lãnh đạo đơn vị chuyên trách CNTT ký phê duyệt định kỳ tối thiểu 06 tháng/lần).",
-"3": "Dashboard hiển thị thống kê lượng truy cập, luồng phân quyền và tình trạng tài khoản theo thời gian thực.",
-"4": "Log truy cập (Audit logs) được hệ thống tự động xuất theo lịch và gửi tự động về kho lưu trữ an toàn của bộ phận ATTT/SOC. Có hồ sơ Đánh giá tác động xử lý dữ liệu cá nhân (theo Nghị định số 356/2025/NĐ-CP) đối với ít nhất các CSDL có chứa dữ liệu cá nhân.",
-"5": "Hệ thống SIEM/Quản trị log ghi nhận liên tục, tự động phát hiện và cảnh báo tức thời khi có truy cập trái phép, tải dữ liệu lớn hoặc vượt quyền. 100% tập dữ liệu nhạy cảm được mã hóa (data at rest và data in transit); hệ thống tự động nhận diện và ẩn danh hóa dữ liệu cá nhân (data masking)."
-},
-"6": {
-"0": "Không có quy trình hay cơ chế theo dõi sự cố dữ liệu.",
-"1": "Sổ ghi chép hoặc file Excel theo dõi việc tiếp nhận và xử lý sự cố dữ liệu thủ công, thiếu thông tin thời gian xử lý.",
-"2": "Văn bản/Quy trình chuẩn xử lý sự cố dữ liệu (Data Incident SOP) quy định rõ các bước và phân loại SLA.",
-"3": "Báo cáo trích xuất từ hệ thống Ticketing/Helpdesk chứng minh đã tiếp nhận và xử lý đạt 50-70% đúng SLA.",
-"4": "Báo cáo thống kê SLA xử lý sự cố từ hệ thống cho thấy >70% sự cố dữ liệu được giải quyết đúng hạn.",
-"5": "Biên bản nghiệm thu khắc phục (RCA - Root Cause Analysis) cho toàn bộ sự cố nghiêm trọng; hệ thống tự động nhận diện và phân tuyến ticket cho đúng Data Steward."
-},
-"7": {
-"0": "Không có Tài liệu thực hiện kiểm tra chất lượng dữ liệu.",
-"1": "Báo cáo/biên bản kiểm tra chất lượng dữ liệu bằng mắt thường hoặc rà soát xuất file Excel thủ công.",
-"2": "Tài liệu thiết kế phần mềm đặc tả các quy tắc (Data Quality Rules) được cài đặt cứng (hard-code) như check null, định dạng ngày tháng.",
-"3": "Hệ thống quản trị cho phép thêm/sửa Data Quality Rule động; Có báo cáo chất lượng dữ liệu xuất từ hệ thống.",
-"4": "Dashboard Giám sát chất lượng (Data Quality Dashboard) chạy tự động định kỳ (hàng ngày/tuần) để đo lường 6 chiều chất lượng.",
-"5": "Tài liệu kỹ thuật Giao diện chứng minh công cụ tích hợp Machine Learning/AI tự động quét bất thường (Anomaly detection) và tự đề xuất luật kiểm tra mới."
-},
-"8": {
-"0": "Không có tài liệu nào.",
-"1": "Sơ đồ luồng dữ liệu vẽ bằng tay, Visio cho một vài chức năng hệ thống nhỏ (System Architecture Diagram chung chung).",
-"2": "Tài liệu thiết kế chi tiết luồng chuyển dữ liệu (Data Flow) có ghi rõ bảng nguồn, bảng đích, các bước biến đổi cơ bản.",
-"3": "Sử dụng công cụ lập bản đồ dữ liệu; có xuất báo cáo chi tiết về nguồn gốc của một tập dữ liệu khi có yêu cầu.",
-"4": "Hình chụp giao diện Data Lineage trên nền tảng QTDL, cho phép người dùng click để xem trực quan sơ đồ luồng dữ liệu chạy từ CSDL gốc đến Báo cáo BI.",
-"5": "Hệ thống quét tự động mã nguồn, tự vẽ sơ đồ luồng dữ liệu ở mức độ cột (Column-level lineage) và tự cập nhật khi CSDL thay đổi."
-},
-"9": {
-"0": "Không có tài liệu cấu trúc dữ liệu.",
-"1": "Bảng mô tả cấu trúc bảng (schema) lưu trên các file Word, Excel tĩnh, thiếu thông tin định nghĩa nghiệp vụ.",
-"2": "Từ điển dữ liệu (Data Dictionary) định dạng chuẩn, được phê duyệt nhưng chỉ bao phủ một số ít CSDL cốt lõi.",
-"3": "Hình chụp áp dụng phần mềm quản lý danh mục siêu dữ liệu tập trung (Data Catalog) trong nội bộ cơ quan.",
-"4": "Các Cronjob/Script tự động crawl cấu trúc schema từ Database (MySQL, Oracle...) đẩy ngược lên hệ thống Data Catalog định kỳ.",
-"5": "Hệ thống tự động đồng bộ 100% metadata lên TTDLQG, có tính năng tự động quét nội dung để gắn nhãn (Auto-tagging) dữ liệu cá nhân/nhạy cảm."
-},
-"10": {
-"0": "Không có thông tin.",
-"1": "Bảng tổng hợp/File Excel ghi nhận các yêu cầu trích xuất, truy vết dữ liệu từ các đơn vị.",
-"2": "Quy trình được ban hành quy định rõ các bước và thời gian tiếp nhận, xử lý yêu cầu truy xuất nguồn gốc dữ liệu (SLA).",
-"3": "Báo cáo hệ thống Helpdesk đo lường thời gian thực tế xử lý các yêu cầu truy vết dữ liệu của người dùng.",
-"4": "Dashboard theo dõi tiến độ xử lý yêu cầu, thể hiện tỷ lệ xử lý đúng SLA (đáp ứng 70-99%).",
-"5": "Cung cấp tính năng Tự phục vụ (Self-service lineage) - người dùng tự tra cứu và truy vết nguồn gốc dữ liệu trực tiếp trên phần mềm mà không cần gửi yêu cầu."
-},
-"11": {
-"0": "Không theo dõi lỗi dữ liệu.",
-"1": "Biên bản, báo cáo hành chính về việc xử lý các dữ liệu bị sai lệch, trùng lặp sau khi phát hiện thủ công.",
-"2": "Danh sách các cảnh báo lỗi dữ liệu (Data anomaly logs) trích xuất từ phần mềm để xử lý.",
-"3": "Báo cáo thống kê thời gian khắc phục (Time-to-resolution) từ khi phát hiện lỗi dữ liệu đến khi sửa xong.",
-"4": "Báo cáo/Dashboard hệ thống cho thấy tỷ lệ hoàn thành sửa lỗi đúng hạn đạt trên 70%.",
-"5": "Công cụ tích hợp tính năng Data Cleansing/Auto-remediation tự động cô lập, làm sạch và sửa các lỗi cấu trúc dữ liệu cơ bản theo quy tắc định trước."
-},
-"12": {
-"0": "Không có cập nhật tài liệu cấu trúc.",
-"1": "Các bản sửa đổi định nghĩa, cấu trúc (Word/Excel) được cập nhật thủ công, nhỏ giọt.",
-"2": "Văn bản/Kế hoạch yêu cầu rà soát và cập nhật Từ điển dữ liệu định kỳ (ví dụ: 6 tháng/lần).",
-"3": "Báo cáo rà soát nội bộ so khớp giữa danh mục bảng trong CSDL với danh mục định nghĩa trên Data Catalog, cho ra tỷ lệ bao phủ.",
-"4": "Lịch sử hệ thống (Sync Logs) ghi nhận việc đồng bộ cấu trúc mới từ hệ thống nguồn vào Data Catalog hoàn toàn tự động.",
-"5": "Hệ thống tự động so khớp liên tục; tự động sinh cảnh báo/ticket khi phát hiện bảng/cột mới trong CSDL nhưng chưa được định nghĩa trong Catalog."
-},
-"13": {
-"0": "Không sử dụng phần mềm hỗ trợ nào.",
-"1": "Sử dụng các đoạn code tự viết hoặc công cụ mã nguồn mở nhỏ lẻ chỉ dành cho nhân sự kỹ thuật thao tác lệnh.",
-"2": "Hợp đồng/Biên bản nghiệm thu mua sắm phần mềm QTDL chuyên biệt, nhưng chưa liên kết (VD: có công cụ chất lượng nhưng thiếu Từ điển).",
-"3": "Giao diện/Tài liệu kỹ thuật của phần mềm nền tảng dữ liệu dùng chung (LGSP/NDOP/MDM) có tích hợp đầy đủ các mô-đun QTDL cơ bản.",
-"4": "Hình ảnh hệ thống giám sát tập trung, có cấu hình cảnh báo tự động qua Email/SMS cho Data Owner khi có sự kiện bất thường.",
-"5": "Tài liệu kỹ thuật hoặc thực tế hệ thống minh chứng ứng dụng Machine Learning trong việc gợi ý định dạng, ghép nối hoặc làm sạch dữ liệu tự động."
-},
-"14": {
-"0": "Quy trình thực hiện bằng tay 100%.",
-"1": "Một vài script nhỏ tự viết (ETL scripts, batch files) để chuyển đổi dữ liệu thủ công.",
-"2": "Thiết lập Cronjob/Scheduler để tự động chạy các tác vụ trích xuất, sao lưu tổng hợp dữ liệu định kỳ.",
-"3": "Báo cáo thống kê từ hệ thống hiển thị số lượng lớn các tác vụ rà soát chất lượng, luân chuyển file được tự động hóa.",
-"4": "Hệ thống có sơ đồ thiết lập kịch bản tự động hóa (Automated Workflows) kết nối các luồng dữ liệu nghiệp vụ.",
-"5": "Minh chứng hệ thống DataOps CI/CD áp dụng cho dữ liệu: tự động test dữ liệu, tự động triển khai model và giám sát chất lượng đầu ra mà không cần con người."
-},
-"15": {
-"0": "Báo cáo vận hành ghi nhận >5 sự cố downtime mất truy cập trong năm.",
-"1": "Báo cáo ghi nhận 3-5 sự cố downtime kéo dài hơn 1 giờ.",
-"2": "Báo cáo ghi nhận 2 sự cố downtime.",
-"3": "Báo cáo ghi nhận duy nhất 1 sự cố downtime.",
-"4": "Không có downtime >1h; Log hệ thống ghi nhận các cảnh báo nguy cơ sự cố (RAM/CPU/Disk đầy) nhưng quản trị viên đã can thiệp chặn đứng kịp thời.",
-"5": "Tài liệu kiến trúc High Availability / Disaster Recovery; Biên bản diễn tập phục hồi sau thảm họa (DR Test) tự động chuyển sang server dự phòng thành công mà không gián đoạn."
-},
-"16": {
-"0": "In bản cứng, ký tay để xin quyền truy cập/khai thác dữ liệu.",
-"1": "Trình duyệt yêu cầu và trao đổi file qua Email thay vì bản cứng.",
-"2": "Dùng phần mềm Quản lý văn bản / E-office để ký duyệt luân chuyển hồ sơ cấp quyền dữ liệu.",
-"3": "Các quy trình xin quyền, báo cáo lỗi dữ liệu được thực hiện trên hệ thống Quản lý yêu cầu (Ticketing/ITSM).",
-"4": "Hệ thống BPMN tự động luân chuyển phê duyệt; ngay khi sếp click duyệt, tài khoản hệ thống tự động sinh ra quyền cho người dùng.",
-"5": "Toàn bộ chuỗi từ yêu cầu -> phê duyệt -> cấp phát -> thu hồi tự động 100%. Hệ thống có module phân tích tối ưu thời gian chờ (SLA Analytics)."
-}
+ "1": {
+  "0": "Chưa có Khung quản trị, quản lý dữ liệu và chưa có dự thảo chính thức.",
+  "1": "Đã có dự thảo Khung nhưng chưa được cấp có thẩm quyền ban hành; hoặc Khung đã được ban hành nhưng tỷ lệ đơn vị triển khai dưới 10%.",
+  "2": "Quyết định ban hành Khung QTDL cấp cơ quan (có chữ ký, đóng dấu); kèm theo danh sách dưới 30% đơn vị trực thuộc có Kế hoạch triển khai nội bộ (được Thủ trưởng đơn vị trực thuộc ký duyệt) hoặc có văn bản phân công vai trò, trách nhiệm quản trị, quản lý dữ liệu tại đơn vị, trong đó xác định đầu mối phụ trách và các vai trò Data Owner, Data Steward, Data Custodian hoặc vai trò tương đương phù hợp với chức năng, nhiệm vụ của đơn vị.",
+  "3": "Báo cáo tình hình triển khai (được Lãnh đạo cơ quan hoặc Trưởng Ban chỉ đạo dữ liệu ký phê duyệt, chứng minh 30-69% đơn vị áp dụng thực chất); Sổ tay/Biên bản họp sửa đổi, cập nhật Khung QLDL hàng năm. Ngoài ra, kèm theo Quyết định cử cán bộ tham gia/tổ chức khóa bồi dưỡng theo Quyết định số 1555/QĐ-TTg.",
+  "4": "Biên bản/Báo cáo kiểm tra, giám sát định ký tình hình tuân thủ Khung QTDL tại phần lớn các đơn vị trực thuộc (từ 70% đến dưới 100% tổng số đơn vị). Báo cáo cần có phụ lục chi tiết kết quả từng đơn vị do tổ kiểm tra chuyên trách ký xác nhận. Ngoài ra, phải có Biên bản cuộc họp do Lãnh đạo cấp cao trực tiếp chủ trì về công tác quản trị dữ liệu trong năm. Yêu cầu 100% đội ngũ được phân công thực hiện nhiệm vụ quản trị, quản lý dữ liệu theo các vai trò có liên quan được đào tạo, bồi dưỡng phù hợp với chức năng, nhiệm vụ được giao; đối với các trường hợp thuộc phạm vi áp dụng của chương trình đào tạo theo Quyết định số 1555/QĐ-TTg, phải có chứng nhận hoàn thành chương trình theo quy định.",
+  "5": "Hình chụp hệ thống hoặc công cụ tự động đo lường, theo dõi tỷ lệ tuân thủ Khung QTDL đạt 100% đơn vị thuộc phạm vi; cho phép tổng hợp và truy xuất kết quả theo từng đơn vị và có dữ liệu vận hành chứng minh cơ chế giám sát đang hoạt động và kết quả được sử dụng trong công tác quản lý, điều hành."
+ },
+ "2": {
+  "0": "Không có tài liệu phân công trách nhiệm.",
+  "1": "Quyết định phân công phụ trách hệ thống chung chung (cho Phòng IT) nhưng không gắn với CSDL hoặc tập dữ liệu cụ thể.",
+  "2": "Văn bản phân công/chỉ định Data Owner/Steward cho một số ít CSDL cơ bản nhưng chưa thành danh mục quản lý hệ thống.",
+  "3": "Ma trận phân công trách nhiệm (RACI) chi tiết bằng văn bản/Excel cho các hệ thống và lập dữ liệu trọng yếu.",
+  "4": "Hệ thống văn bản phân quyền toàn diện; Hồ sơ/Báo cáo đánh giá định kỳ (tối thiểu 06 tháng/lần) việc thực hiện vai trò của Data Owner và Data Steward.",
+  "5": "Hình chụp hệ thống Data Catalog hiển thị rõ vai trò (Owner/Steward) được gán tự động và bắt buộc khi khởi tạo 100% tập dữ liệu mới."
+ },
+ "3": {
+  "0": "Không có tài liệu, chính sách.",
+  "1": "Tài liệu hướng dẫn, dự thảo hoặc quy định nội bộ về tiêu chuẩn dữ liệu nhưng chưa được Thủ trưởng cơ quan hoặc người được Thủ trưởng cơ quan ủy quyền theo quy chế làm việc ký ban hành, do đó chưa có giá trị bắt buộc thi hành đối với các đơn vị trực thuộc.",
+  "2": "Thuộc một trong hai trường hợp: (2a) Đã được cấp có thẩm quyền ban hành, còn trong hạn cập nhật (không quá 24 tháng) nhưng chưa có bằng chứng áp dụng thực tế vào cơ sở dữ liệu đang vận hành; hoặc (2b) Đã được cấp có thẩm quyền ban hành nhưng quá hạn cập nhật (trên 24 tháng), chưa được rà soát, sửa đổi. Ngoài ra, đã ban hành định nghĩa nghiệp vụ cho các chỉ tiêu dữ liệu cốt lõi.",
+  "3": "Sổ tay cập nhật chính sách hoặc Biên bản họp định kỳ của Hội đồng, Tổ dữ liệu về việc rà soát, nâng cấp tiêu chuẩn; định nghĩa nghiệp vụ của các chỉ tiêu dữ liệu được rà soát định ký và công bố trong nội bộ.",
+  "4": "Báo cáo kết quả kiểm tra, giám sát tình hình tuân thủ tiêu chuẩn dữ liệu và tuân thủ định nghĩa nghiệp vụ của các đơn vị khi xây dựng báo cáo, phần mềm, cơ sở dữ liệu mới.",
+  "5": "Hệ thống quản trị (công cụ chất lượng dữ liệu hoặc Danh mục dữ liệu) tự động đối chiếu và cảnh báo khi có cấu trúc dữ liệu, trường dữ liệu mới vi phạm chính sách, tiêu chuẩn hiện hành; định nghĩa nghiệp vụ được quản lý tập trung trên Danh mục dữ liệu và ràng buộc tự động với các báo cáo, chỉ tiêu đầu ra."
+ },
+ "4": {
+  "0": "Không có hoạt động đánh giá.",
+  "1": "Báo cáo đánh giá hiệu quả thực hiện rải rác, không theo quy chuẩn, tự tổng hợp thủ công qua Word/Excel.",
+  "2": "Biểu mẫu báo cáo định kỳ (quý/năm) được ban hành, có số liệu tổng hợp từ các đơn vị báo cáo lên.",
+  "3": "Hình ảnh bảng thông tin điều hành hoặc biểu đồ tổng hợp, hiển thị tối thiểu 03 trong 04 chỉ số đo lường sau, có mốc thời gian và nguồn số liệu rõ ràng: (1) tỷ lệ lấp đầy trường dữ liệu bắt buộc; (2) tỷ lệ tập dữ liệu có Từ điển dữ liệu; (3) số lượng lỗi dữ liệu được phát hiện và số lỗi đã xử lý trong kỳ; (4) tỷ lệ tuân thủ tiêu chuẩn dữ liệu.",
+  "4": "Hệ thống tự động xuất Báo cáo đánh giá hiệu quả quản trị, quản lý dữ liệu theo lịch (tháng hoặc quý) gửi cho Ban lãnh đạo; có bằng chứng báo cáo được sử dụng thực tế trong các phiên họp chỉ đạo, điều hành của lãnh đạo cơ quan, kèm biên bản hoặc chương trình họp.",
+  "5": "Hệ thống tích hợp tính năng cảnh báo trực tiếp cho lãnh đạo ngay khi các chỉ số hiệu quả quản trị dữ liệu sụt giảm dưới ngưỡng đã đặt; có bằng chứng kết quả đánh giá được sử dụng làm căn cứ ra quyết định điều hành trong kỳ."
+ },
+ "5": {
+  "0": "Không có báo cáo kiểm soát truy cập.",
+  "1": "Báo cáo danh sách tài khoản người dùng trích xuất thủ công, không có thông tin lịch sử thao tác (audit trail).",
+  "2": "Biên bản hoặc báo cáo rà soát định ký việc cáp, phân quyền và thu hồi quyền truy cập (được Trưởng bộ phận An toàn thông tin hoặc Lãnh đạo đơn vị chuyên trách CNTT ký phê duyệt định kỳ tối thiểu 06 tháng/lần).",
+  "3": "Dashboard hiển thị thống kê lượng truy cập, luồng phân quyền và tình trạng tài khoản theo thời gian thực; Quyết định phê duyệt Hồ sơ đề xuất cấp độ an toàn hệ thống thông tin đối với Hệ thống chứa cơ sở dữ liệu trong phạm vi đánh giá. [LƯU Ý BẮT BUỘC TỪ MỨC 3 TRỞ LÊN]: Chỉ chấp nhận minh chứng là ảnh chụp trực tiếp từ Dashboard hệ thống hoặc dữ liệu đối soát tự động từ các hệ thống, nền tảng có liên quan. Không chấp nhận báo cáo tự tổng hợp trên Excel/giấy.",
+  "4": "Log truy cập (Audit logs) được hệ thống tự động xuất theo lịch và gửi tự động về kho lưu trữ an toàn của bộ phận ATTT/SOC. Có hồ sơ Đánh giá tác động xử lý dữ liệu cá nhân (theo Nghị định số 356/2025/NĐ-CP) đối với ít nhất các CSDL có chứa dữ liệu cá nhân: Quyết định phê duyệt Hồ sơ đề xuất cấp độ an toàn hệ thống thông tin đối với hệ thống chứa cơ sở dữ liệu trong phạm vi đánh giá. [LƯU Ý]: Minh chứng có thể là file log trích xuất đã được che, lược bỏ hoặc ẩn thông tin không cần thiết; kết quả đối soát trên hệ thống; biên bản kiểm tra, xác minh tại chỗ; hoặc văn bản xác nhận của đơn vị quản trị hệ thống. Đối với thông tin thuộc phạm vi bí mật nhà nước, dữ liệu cá nhân, dữ liệu hạn chế tiếp cận hoặc tài liệu nhạy cảm, không yêu cầu chuyển giao nhật ký hệ thống hoặc dữ liệu gốc lên hệ thống tập trung.",
+  "5": "Hệ thống SIEM/Quản trị log ghi nhận liên tục, tự động phát hiện và cảnh báo tức thời khi có truy cập trái phép, tài dữ liệu lớn hoặc vượt quyền. 100% tập dữ liệu nhạy cảm được che giấu (data masking) và mã hóa (data encryption, data at rest và data in transit); hệ thống tự động nhận diện và an danh hóa dữ liệu cá nhân (data masking); Quyết định phê duyệt Hồ sơ đề xuất cấp độ an toàn hệ thống thông tin đối với hệ thống chứa cơ sở dữ liệu trong phạm vi đánh giá."
+ },
+ "6": {
+  "0": "Không có quy trình hay cơ chế theo dõi sự cố dữ liệu.",
+  "1": "Sổ ghi chép hoặc file Excel theo dõi việc tiếp nhận và xử lý sự cố dữ liệu thủ công, thiếu thông tin thời gian xử lý.",
+  "2": "Văn bản/Quy trình chuẩn xử lý sự cố dữ liệu (Data Incident SOP) quy định rõ các bước và phân loại SLA.",
+  "3": "Báo cáo trích xuất từ hệ thống Ticketing/Tlelpdesk chứng minh đã tiếp nhận và xử lý đạt 50-70% đúng SLA.",
+  "4": "Báo cáo thống kê SLA xử lý sự cố từ hệ thống cho thấy >70% sự cố dữ liệu được giải quyết đúng hạn.",
+  "5": "Biên bản nghiệm thu khắc phục (RCA - Root Cause Analysis) cho toàn bộ sự cố nghiêm trọng; hệ thống tự động nhận diện và phân tuyến ticket cho đúng Data Steward."
+ },
+ "7": {
+  "0": "Không có Tài liệu thực hiện kiểm tra chất lượng dữ liệu.",
+  "1": "Báo cáo/biên bản kiểm tra chất lượng dữ liệu bằng mắt thường hoặc rà soát xuất file Excel thủ công.",
+  "2": "Tài liệu thiết kế phần mềm đặc tả các quy tắc (Data Quality Rules) được cài đặt cứng (hard-code) như check null, định dạng ngày tháng.",
+  "3": "Hệ thống quản trị cho phép thêm/sửa Data Quality Rule động; Có báo cáo chất lượng dữ liệu xuất từ hệ thống.",
+  "4": "Dashboard Giám sát chất lượng (Data Quality Dashboard) chạy tự động theo chu kỳ đã được cơ quan thiết lập bằng văn bản, có nhật ký thực thi chứng minh việc chạy đúng chu kỳ, đo lường 6 chiều chất lượng dữ liệu.",
+  "5": "Công cụ có năng lực phát hiện bất thường tự động (Anomaly detection) và tự đề xuất quy tắc kiểm tra mới, kèm báo cáo kết quả 12 tháng gần nhất thể hiện tỷ lệ lỗi được phát hiện tự động, thời gian phát hiện trung bình và mức giảm lỗi tồn đọng so với kỳ trước."
+ },
+ "8": {
+  "0": "Không có tài liệu nào.",
+  "1": "Sơ đồ luồng dữ liệu vẽ bằng tay, Visio cho một vài chức năng hệ thống nhỏ (System Architecture Diagram chung chung).",
+  "2": "Tài liệu thiết kế chi tiết luồng chuyển dữ liệu (Data Flow) có ghi rõ bảng nguồn, bảng đích, các bước biến đổi cơ bản.",
+  "3": "Sử dụng công cụ lập bản đồ dữ liệu; có xuất báo cáo chi tiết về nguồn gốc của một tập dữ liệu khi có yêu cầu. [LƯU Ý BẮT BUỘC TỪ MỨC 3 TRỞ LÊN]: Báo cáo/Tài liệu phải là file (export) được sinh ra từ công cụ phần mềm, không chấp nhận tài liệu do con người tự gõ/vẽ tay.",
+  "4": "Hình chụp giao diện Data Lineage trên nền tảng QTDL, cho phép người dùng click để xem trực quan sơ đồ luồng dữ liệu chạy từ CSDL gốc đến Báo cáo BI. Minh chứng video clip (screencast dưới 1 phút) demo thao tác truy vết trực tiếp trên hệ thống (hoặc URL để Tổ đánh giá truy cập đối soát).",
+  "5": "Hệ thống phần mềm tự động quét tự động mã nguồn, tự vẽ sơ đồ luồng dữ liệu ở mức độ cột (Column-level lineage) và tự cập nhật khi CSDL thay đổi. (Minh chứng bằng video clip demo tính năng quét và cập nhật tự động trực tiếp trên hệ thống)"
+ },
+ "9": {
+  "0": "Không có tái liệu cấu trúc dữ liệu.",
+  "1": "Bảng mô tả cấu trúc bảng (schema) lưu trên các file Word, Excel tĩnh, thiếu thông tin định nghĩa nghiệp vụ.",
+  "2": "Metaldata định dạng chuẩn, được phê duyệt nhưng chỉ bao phủ một số ít CSDL cốt lõi.",
+  "3": "Hình chụp áp dụng phần mềm quản lý danh mục siêu dữ liệu tập trung (Data Catalog) trong nội bộ cơ quan.",
+  "4": "Các Cronjob/Script tự động crawl cấu trúc schema từ Database (MySQL, Oracle...) đẩy ngược lên hệ thống Data Catalog định kỳ.",
+  "5": "Hệ thống tự động đồng bộ 100% metadata lên TTDLQG, có tính năng tự động quét nội dung để gắn nhãn (Auto- tagging) dữ liệu cá nhân/nhạy cảm."
+ },
+ "10": {
+  "0": "Không có thông tin.",
+  "1": "Bảng tổng hợp/File Excel ghi nhận các yêu cầu trích xuất, truy vết dữ liệu từ các đơn vị.",
+  "2": "Quy trình được ban hành quy định rõ các bước và thời gian tiếp nhận, xử lý yêu cầu truy xuất nguồn gốc dữ liệu (SLA).",
+  "3": "Báo cáo hệ thống Helpdesk đo lường thời gian thực tế xử lý các yêu cầu truy vết dữ liệu của người dùng.",
+  "4": "Dashboard theo dõi tiến độ xử lý yêu cầu, thể hiện tỷ lệ xử lý đúng SLA (đáp ứng 70- 99%).",
+  "5": "Cung cấp tính năng Tự phục vụ (Self- service lineage) - người dùng tự tra cứu và truy vết nguồn gốc dữ liệu trực tiếp trên phần mềm mà không cần gửi yêu cầu."
+ },
+ "11": {
+  "0": "Không theo dõi lỗi dữ liệu.",
+  "1": "Biên bản, báo cáo hành chính về việc xử lý các dữ liệu bị sai lệch, trùng lặp sau khi phát hiện thủ công.",
+  "2": "Danh sách các cảnh báo lỗi dữ liệu (Data anomaly logs) trích xuất từ phần mềm để xử lý.",
+  "3": "Báo cáo thống kê thời gian khắc phục (Time-to-resolution) từ khi phát hiện lỗi dữ liệu đến khi sửa xong.",
+  "4": "Báo cáo/Dashboard hệ thống cho thấy tỷ lệ hoàn thành sửa lỗi đúng hạn đạt trên 70%.",
+  "5": "Công cụ tự động phát hiện, phân loại, cô lập lỗi dữ liệu và gợi ý phương án sửa lỗi kèm mức độ tin cậy để người có thẩm quyền phê duyệt. Việc tự động sửa lỗi chỉ được áp dụng đối với lỗi cấu trúc, lỗi định dạng kỹ thuật thuộc phạm vi dữ liệu do chính cơ quan tạo lập và phải có nhật ký ghi nhận đầy đủ mọi thay đổi. Đối với dữ liệu tiếp nhận từ cơ quan, tổ chức khác hoặc dữ liệu mà việc thay đổi giá trị làm phát sinh trách nhiệm pháp lý, không được tự động sửa đổi giá trị dữ liệu; hệ thống chỉ được cảnh báo, cô lập và chuyển phản hồi về đơn vị tạo lập dữ liệu để xác nhận, xử lý. Đối với các lỗi logic nghiệp vụ, hệ thống tự động phát cảnh báo và định tuyến đến đúng tài khoản người có thẩm quyền để xử lý."
+ },
+ "12": {
+  "0": "Không có cập nhật tài liệu cấu trúc.",
+  "1": "Các bản sửa đổi định nghĩa, cấu trúc (Word/Excel) được cập nhật thủ công, nhỏ giọt.",
+  "2": "Văn bản/Kế hoạch yêu cầu rà soát và cập nhật Từ điển dữ liệu định ký (ví dụ: 6 tháng/lần).",
+  "3": "Báo cáo rà soát nội bộ so khớp giữa danh mục bảng trong CSDL với danh mục định nghĩa trên Data Catalog, cho ra tỷ lệ bao phủ.",
+  "4": "Lịch sử hệ thống (Sync Logs) ghi nhận việc đồng bộ cấu trúc mới từ hệ thống nguồn vào Data Catalog hoàn toàn tự động.",
+  "5": "Hệ thống tự động so khớp liên tục; tự động sinh cảnh báo/ticket khi phát hiện bảng/cột mới trong CSDL nhưng chưa được định nghĩa trong Catalog."
+ },
+ "13": {
+  "0": "Không sử dụng phần mềm hỗ trợ nào.",
+  "1": "Sử dụng các đoạn code tự viết hoặc công cụ mã nguồn mở nhỏ lẻ chỉ dành cho nhân sự kỹ thuật thao tác lệnh.",
+  "2": "Hình chụp giao diện (hoặc video clip ngắn) minh chứng các phần mềm QTDL chuyên biệt đang thực sự hoạt động có dữ liệu bên trong Hợp đồng/Biên bản nghiệm thu mua sắm phần mềm QTDL chuyên biệt, nhưng chưa liên kết (VD: có công cụ chất lượng nhưng thiếu Từ điển).",
+  "3": "Có nền tảng hoặc hệ thống tập trung hỗ trợ nhiều chức năng quản trị, quản lý dữ liệu; các thành phần có khả năng kết nối, trao đổi dữ liệu và có bằng chứng vận hành thực tế; Tài liệu về biện pháp biện pháp bảo đảm an toàn, bảo mật đối với công kết nối dữ liệu dùng chung: xác thực kết nối, giới hạn tần suất truy cập, kiểm soát lạm dụng API và kết quả quét lỗ hổng bảo mật định kỳ (nếu có). [LƯU Ý ĐẶC BIỆT]: Trường hợp cơ quan kết nối, khai thác NDOP, dữ liệu hoặc kết quả kiểm tra, đối soát được khai thác từ NDOP, nếu có và phù hợp với tiêu chí tương ứng, có thể được sử dụng làm nguồn minh chứng; việc xác định mức điểm của Chỉ số 1.3 vẫn thực hiện trên cơ sở đầy đủ tiêu chí và bằng chứng quy định tại bằng chấm điểm của Chỉ số này.",
+  "4": "File nhật ký (Log) trích xuất từ hệ thống ghi nhận lịch sử các cảnh báo tự động (qua Email/SMS) đã được gửi thành công cho Data Owner khi có sự kiện bất thường; Tài liệu về biện pháp biện pháp bảo đảm an toàn, bảo mật đối với cổng kết nối dữ liệu dùng chung: xác thực kết nối, giới hạn tần suất truy cập, kiểm soát lạm dụng API và kết quả quét lỗ hổng bảo mật định kỳ (nếu có).",
+  "5": "Báo cáo trích xuất từ hệ thống hoặc nhật ký vận hành chứng minh nền tảng có khả năng tự động phân tích, phát hiện, gợi ý hoặc xử lý các nghiệp vụ quản trị dữ liệu; có thể ứng dụng trí tuệ nhân tạo, học máy hoặc giải pháp tương đương; Tài liệu về biện pháp biện pháp bảo đảm an toàn, bảo mật đối với cổng kết nối dữ liệu dùng chung: xác thực kết nối, giới hạn tần suất truy cập, kiểm soát lạm dụng API và kết quả quét lỗ hổng bảo mật định kỳ (nếu có). Việc ứng dụng trí tuệ nhân tạo, học máy trong hỗ trợ quản trị dữ liệu được ghi nhận là một trong các bằng chứng về hiệu quả, không phải điều kiện bắt buộc để đạt mức điểm này."
+ },
+ "14": {
+  "0": "Quy trình thực hiện bằng tay 100%.",
+  "1": "Một vài script nhỏ tự viết (ETL scripts, batch files) để chuyển đổi dữ liệu thủ công.",
+  "2": "Thiết lập Cronjob/Scheduler để tự động chạy các tác vụ trích xuất, sao lưu tổng hợp dữ liệu định kỳ.",
+  "3": "Báo cáo thống kê từ hệ thống hiển thị số lượng lớn các tác vụ rà soát chất lượng, luân chuyển file được tự động hóa.",
+  "4": "Hệ thống có sơ đồ thiết lập kịch bản tự động hóa (Automated Workflows) kết nối các luồng dữ liệu nghiệp vụ.",
+  "5": "Minh chứng hệ thống DataOps CI/CD áp dụng cho dữ liệu: tự động test dữ liệu, tự động triển khai model và giám sát chất lượng đầu ra mà không cần con người."
+ },
+ "15": {
+  "0": "Báo cáo trích xuất tự động từ hệ thống giám sát (Monitoring Tool) ghi nhận >5 sự cố downtime mất truy cập trong năm. (Hoặc cơ quan hoàn toàn không có công cụ giám sát tự động nào).",
+  "1": "File Log / Báo cáo Uptime xuất từ hệ thống giám sát tự động ghi nhận 3-5 sự cố downtime kéo dài hơn 1 giờ.",
+  "2": "File Log / Báo cáo Uptime xuất từ hệ thống giám sát tự động ghi nhận 2 sự cố downtime kéo dài hơn 1 giờ.",
+  "3": "File Log / Báo cáo Uptime xuất từ hệ thống giám sát tự động ghi nhận duy nhất 1 sự cố downtime kéo dài hơn 1 giờ.",
+  "4": "Không có downtime > 1h; Log hệ thống ghi nhận các cảnh báo nguy cơ sự cố (RAM/CPU/Disk đầy) nhưng quản trị viên đã can thiệp chặn đứng kịp thời.",
+  "5": "Tài liệu kiến trúc High Availability / Disaster Recovery; Biên bản diễn tập phục hồi sau thảm họa (DR Test) kèm theo Log hệ thống ghi nhận quá trình tự động chuyển sang server dự phòng thành công mà không gián đoạn."
+ },
+ "16": {
+  "0": "In bản cứng, ký tay để xin quyền truy cập/khai thác dữ liệu.",
+  "1": "Trình duyệt yêu cầu và trao đổi file qua Email thay vì bản cứng.",
+  "2": "Dùng phần mềm Quản lý văn bản / E- office để ký duyệt luân chuyển hồ sơ cấp quyền dữ liệu.",
+  "3": "Các quy trình xin quyền, báo cáo lỗi dữ liệu được thực hiện trên hệ thống Quản lý yêu cầu (Ticketing/ITSM).",
+  "4": "Hệ thống BPMN tự động luân chuyển phê duyệt; ngay khi Lãnh đạo đơn vị chọn phê duyệt, tài khoản hệ thống tự động sinh ra quyền cho người dùng.",
+  "5": "Toàn bộ chuỗi từ yêu cầu - phê duyệt - cấp phát - thu hồi tự động 100%. Hệ thống có module phân tích tải ưu thời gian chờ (SLA Analytics)."
+ }
 }
