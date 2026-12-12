@@ -17,8 +17,7 @@
    python3 _handoff/scripts/err.py _handoff/scripts/lists.txt   # kỳ vọng in: 0 []
    python3 _handoff/scripts/err.py _handoff/scripts/forms.txt   # kỳ vọng in: 0 []
    ```
-   - Chạy các lệnh này từ thư mục gốc repo.
-   - Đường dẫn trong `lists.txt` và `forms.txt` là tương đối so với thư mục làm việc, nên khi cần có thể `cd _handoff/scripts`.
+   - Chạy các lệnh này từ thư mục gốc repo. `lists.txt` và `forms.txt` chứa các route dạng hash của app.
 4. Báo chị một câu là em đã nắm bối cảnh, rồi hỏi chị việc tiếp theo. Nếu chị chưa có yêu cầu mới, nêu ngắn các mục ở phần "Việc còn dở".
 
 
