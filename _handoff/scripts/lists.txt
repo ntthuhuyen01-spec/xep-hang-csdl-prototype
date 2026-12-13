@@ -48,3 +48,11 @@
 /quan-tri-he-thong/quan-tri-tai-khoan
 /quan-tri-he-thong/sao-luu-phan-loai-du-lieu
 /quan-tri-he-thong/tra-cuu-ma-ho-tro
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/tiep-nhan-ket-qua
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/tong-hop-theo-ky
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/van-de-ton-tai
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/bao-cao-dinh-ky
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/cau-hinh-ky-bao-cao
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/pham-vi-khai-thac
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/yeu-cau-phan-tich
+/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/ket-qua-phan-tich
