@@ -1,6 +1,6 @@
 # HANDOFF — đọc file này trước tiên (dành cho Claude)
 
-> **Gửi Claude:** Em là trợ lý tiếp quản dự án prototype "Xếp hạng CSDL & Đánh giá mức độ trưởng thành quản trị dữ liệu" của chị Huyền. Phiên trước đã làm đến commit `3b74935` (12/12/2026). **Hãy đọc hết file này**, rồi làm theo mục "Việc đầu tiên". Từ nay trả lời bằng tiếng Việt, ngắn gọn, xưng "em", gọi "chị".
+> **Gửi Claude:** Em là trợ lý tiếp quản dự án prototype "Xếp hạng CSDL & Đánh giá mức độ trưởng thành quản trị dữ liệu" của chị Huyền. Phiên trước đã làm đến commit `adfe04f` (13/12/2026). **Hãy đọc hết file này**, rồi làm theo mục "Việc đầu tiên". Từ nay trả lời bằng tiếng Việt, ngắn gọn, xưng "em", gọi "chị".
 
 ## 0. Việc đầu tiên khi nhận file
 
@@ -21,7 +21,7 @@
 4. Báo chị một câu là em đã nắm bối cảnh, rồi hỏi chị việc tiếp theo. Nếu chị chưa có yêu cầu mới, nêu ngắn các mục ở phần "Việc còn dở".
 
 
-Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm). Ngôn ngữ làm việc: tiếng Việt, xưng "em", gọi "chị".
+Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm). Ngôn ngữ làm việc: tiếng Việt, xưng "em", gọi "chị".
 
 ---
 
@@ -56,7 +56,7 @@ Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 | Link chạy (GitHub Pages) | https://ntthuhuyen01-spec.github.io/xep-hang-csdl-prototype/ |
 | File trên máy chị (OneDrive) | `/Users/thuhuyen/Library/CloudStorage/OneDrive-Personal/Documents/Aequitas/XHĐG CSDL/XepHangCSDL_DoLuongChatLuong_index.html` |
 | Bản sao trong Project Files | `prototype/XepHangCSDL_DoLuongChatLuong_index.html` |
-| Commit app mới nhất | `3b74935` (bằng chứng theo 5645). Chạy `git log --oneline -10` để xem lịch sử |
+| Commit app mới nhất | `adfe04f` (13/12: quyền dữ liệu MTT, menu Bộ ngành, bảng điểm công bố). Chạy `git log --oneline -10` để xem lịch sử |
 
 **Cấu trúc**
 - Toàn bộ app nằm trong **một file `index.html` đã bundle và minify**, khoảng 9,6 MB. Bên trong là React, antd 6, Tailwind và dữ liệu giả (mock) cùng API giả ngay trong file. Repo chỉ có thêm `.nojekyll`.
@@ -89,8 +89,9 @@ Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 
 **Deploy (mỗi lần sửa xong tự đẩy luôn, không cần hỏi lại)**
 1. `git pull` trước khi sửa và trước khi push. Còn một luồng chat khác ("Chỉnh prototype Xếp hạng CSDL và đo lường chất lượng") cũng push vào cùng repo này.
-2. Commit, rồi `git push origin main`. GitHub Pages tự build trong khoảng 1 phút. Kiểm tra bằng:
-   `gh api 'repos/ntthuhuyen01-spec/xep-hang-csdl-prototype/actions/runs?per_page=1' --jq '.workflow_runs[0]|.head_sha[:7]+" "+.status+" "+(.conclusion//"")'`
+2. Commit (cuối message thêm dòng Co-Authored-By theo hướng dẫn hệ thống), `git pull --rebase`, rồi `git push origin main`. GitHub Pages tự build trong khoảng 1 phút.
+   - Trên máy Mac của chị, push qua **SSH key có sẵn**; máy không có `gh`.
+   - Chỉ push khi `err.py lists.txt` và `err.py forms.txt` đều in `0 []`.
 3. Cập nhật file trên máy chị (đường dẫn OneDrive ở bảng trên):
    - Nếu em có quyền truy cập thư mục đó (folder access), ghi đè trực tiếp.
    - Nếu không, báo chị tải `index.html` mới từ repo.
@@ -100,6 +101,8 @@ Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 
 **Kiểm thử** (Playwright; script trong `_handoff/scripts/` của repo)
 - `lib.py`: đăng nhập superadmin.
+- Đăng nhập vai trò khác: trên màn đăng nhập bấm "Xem thêm", rồi bấm dòng có `(bn.canbo.btc)`, `(bn.lanhdao.bca)`, `(bn.canbo.c06)`, `(c12.taolap)`, `(hoidong.chutich)`…, rồi "Đăng nhập".
+- Ngữ cảnh MTT: bấm menu "Đánh giá mức độ trưởng thành" (hoặc `sessionStorage.xhLoai='MTT_QTDL'` với superadmin).
 - `dt.py <route,...>`: chụp màn hình.
 - `dom2.py <route> <js>`: đọc DOM.
 - `err.py lists.txt` và `err.py forms.txt`: đếm lỗi JS trên toàn bộ màn danh sách và form. Trước khi push, cả hai phải bằng 0.
@@ -141,7 +144,10 @@ Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
   - Không dùng dải màu đỏ (landing) trên tiêu đề.
   - Nội dung trải đều theo bố cục 2 cột để đỡ trống. Có dòng ghi chú ngắn dưới tiêu đề.
 - Form "Quản lý bộ tiêu chí": nền sáng, bỏ nền xám.
-- Icon phải đúng nghĩa (ví dụ nút "Lập kế hoạch" không dùng icon xoá).
+- Icon phải đúng nghĩa (ví dụ nút "Lập kế hoạch" không dùng icon xoá). Icon nút lấy qua `KC(label)` với bảng `GC` và bảng alias `mgt`.
+- Trạng thái dạng nhãn dùng chung component `oU` (`{label,color,icon}`); chữ tự do dùng `xhTagTxt(v)` (Chưa/Chờ/nháp → vàng; Từ chối/Quá hạn/Bác bỏ → đỏ; hoàn thành/Đã duyệt/Đã gửi → xanh lá; Đang → xanh dương).
+- Danh sách nghiệp vụ dùng `o7` (thẻ đếm + bảng). Bọc nhanh qua `xhAppList({entity,filter,map,ver,columns,...})`; `ver` phải đổi khi dữ liệu phụ nạp xong để bảng vẽ lại.
+- Số liệu trong bảng: class `.xh-code` (mã), `.xh-num` (số), `.xh-pg` (thanh tiến độ), `.xh-sr`/`.xh-rk-A..D` (điểm kèm hạng).
 
 ## 5. Quy tắc làm việc với chị
 
@@ -149,7 +155,23 @@ Cập nhật: 12/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 - "**Không được tự bật lên các màn hình trên giao diện của tôi**": không mở cửa sổ hay ứng dụng trên Mac của chị, không dùng Remote Control. Chỉ push từ cloud và ghi file qua folder access.
 - Hỏi trước khi làm thay đổi lớn đi ngược lựa chọn của chị.
 
+## 5b. Nhật ký 13/12/2026 (đã đẩy lên link)
+
+- Căn cứ pháp lý (khoá kết quả chấm điểm): thu gọn, Mô tả + Kết luận cùng một hàng.
+- Giải trình XH: bỏ cột Ngày cập nhật, "Thời gian" → "Hạn giải trình", cột thao tác hẹp; danh sách CSDL hiện "64.33 [C]".
+- Giải trình MTT (`OVi`, `kVi`, `AVi`): đồng bộ style XH — thêm Bộ tiêu chí, Hạng mức, Tiến độ, Loại kỳ, mã kỳ ở dòng phụ, nút Xuất Excel (CSV).
+- Rà và sửa icon sai trên 51 route (Lập kế hoạch, Thêm hoạt động, Tạo đoàn kiểm tra).
+- Báo cáo kết quả theo cơ quan (`xhBcPage`): 3 bước theo URL `?ky=` → `&p=`; C12 sửa được Điểm mạnh/yếu, Phần 4, Phần 5, Đề xuất ưu tiên khi báo cáo còn Bản nháp (lưu localStorage `xhMttBaoCao_v1`).
+- QĐ 5645 Mục V.3.3 không bắt buộc gửi báo cáo cơ quan cùng lúc với kết quả → chị chốt **giữ tách riêng**.
+- Mã tiêu chí màn giải trình XH: ánh xạ dữ liệu cũ KPI-TC-x-y sang mã cấu hình TC1a… (`XH2910TC`/`XH2910NH`). Bộ cũ chỉ có nhóm TC1, TC2, TC3, TC5; trọng số vẫn là số cũ.
+- **Quyền dữ liệu:** Bộ ngành chỉ thấy đối tượng của mình ở danh sách/chi tiết giải trình MTT (`xhOwnMtt()` dùng bảng `TKt` vai trò → đơn vị). Đã quét 4 tài khoản BN (BTC, BCA, C06, CAHN) trên toàn bộ route: không còn lộ dữ liệu bộ khác (C06 thấy CSDL dân cư của BCA là hợp lệ vì C06 chủ quản).
+- Menu MTT cho Bộ ngành: mở Báo cáo kết quả theo cơ quan, Kế hoạch nâng cấp, Lộ trình phát triển (gắn `resource: RESULT_PUBLICATION`); dữ liệu tự lọc theo đơn vị.
+- Xếp loại & công bố (MTT, chi tiết đối tượng): bảng điểm hiện mã CS01–CS16, tên thật và "Nội dung đánh giá" lấy từ cấu hình (`xhCsCell`, ánh xạ MTT-NN → CSNN), nhóm theo cấu hình; Bộ ngành xem danh sách đối tượng không còn cột STT.
+
 ## 6. Việc còn dở / chưa làm
+
+- Cấu hình chỉ số MTT không có trường "Mô tả" riêng; bảng điểm đang hiện "Nội dung đánh giá" (phần lớn giống nhau giữa các chỉ số). Hỏi chị có muốn hiện thang mức (KPI) thay thế không.
+- Rà tiếp quyền dữ liệu các màn khác ngoài giải trình (Dashboard, Tự chấm, Kết quả sơ bộ) nếu chị yêu cầu thêm vai trò mới.
 
 - Ô **"Chưa đo lường được"** hiện chỉ có tác dụng trên giao diện: chưa lưu vào phiếu, chưa tính vào điểm hay báo cáo.
 - **Ưu tiên 2 và 3** trong danh sách 9 màn đã đề xuất (bên luồng chat "Chỉnh prototype Xếp hạng CSDL và đo lường chất lượng") chưa làm.
