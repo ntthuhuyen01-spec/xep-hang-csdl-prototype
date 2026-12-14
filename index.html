@@ -1390,8 +1390,8 @@ var xhHdPre=[`Nháp`,`Chờ duyệt thành lập`,`Từ chối thành lập`],xh
 function xhE(t,p,...c){p=p||{};if(c.length)p={...p,children:c.length===1?c[0]:c};return(c.length>1?Z.jsxs:Z.jsx)(t,p)}
 function xhHdD(d){return d?`${d.slice(8,10)}/${d.slice(5,7)}/${d.slice(0,4)}`:`—`}
 function xhHdToday(){let e=new Date;return e.setMinutes(e.getMinutes()-e.getTimezoneOffset()),e.toISOString().slice(0,10)}
-function xhHdWin(k){if(!k)return{tu:null,den:null};let g=k.giaiDoan||[],i=g.findIndex(e=>/hội đồng/i.test(e.ten||``)&&!/trình/i.test(e.ten||``));return i<0?{tu:k.ngayBatDau||null,den:k.ngayKetThuc||null}:{tu:i>0?g[i-1].hanChot:k.ngayBatDau,den:g[i].hanChot}}
-function xhHdHL(v,ky){return v&&v.hieuLucTu?{tu:v.hieuLucTu,den:v.hieuLucDen}:xhHdWin(ky)}
+var xhHdTestKy=`K-MTT-2027-1`;function xhHdWin(k){if(!k)return{tu:null,den:null};if(k.id===xhHdTestKy){let t=xhHdToday();return{tu:t,den:t}}let g=k.giaiDoan||[],i=g.findIndex(e=>/hội đồng/i.test(e.ten||``)&&!/trình/i.test(e.ten||``));return i<0?{tu:k.ngayBatDau||null,den:k.ngayKetThuc||null}:{tu:i>0?g[i-1].hanChot:k.ngayBatDau,den:g[i].hanChot}}
+function xhHdHL(v,ky){if(v&&v.kyXepHangId===xhHdTestKy){let t=xhHdToday();return{tu:t,den:t}}return v&&v.hieuLucTu?{tu:v.hieuLucTu,den:v.hieuLucDen}:xhHdWin(ky)}
 function xhHdAcc(v,w){let n=xhHdN(v.trangThai);if(xhHdPre.includes(n))return{label:`Chưa cấp tài khoản`,color:`default`};if(n===`Đã thông qua`||n===`Không thông qua`)return{label:`Đã vô hiệu hóa`,color:`red`,note:`Hết bước thẩm định`};w=w||xhHdHL(v);let t=xhHdToday();return w.den&&t>w.den?{label:`Đã vô hiệu hóa`,color:`red`,note:`Hết thời hạn`}:w.tu&&t<w.tu?{label:`Chưa đến hiệu lực`,color:`gold`}:{label:`Đang hiệu lực`,color:`green`}}
 function xhHdCT(v){return(v.thanhVien||[]).find(e=>e.vaiTro===`CHU_TICH`)}
 function xhHdIsHD(u){return/^hoidong\./.test(u||``)||/^hd[a-z0-9]*\.(chutich|tv\d+)$/.test(u||``)}
