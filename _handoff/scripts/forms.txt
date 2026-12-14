@@ -43,3 +43,8 @@
 /quan-tri-he-thong/quan-tri-tai-khoan/create
 /quan-tri-he-thong/quan-tri-tai-khoan/e0000000-0000-4000-8000-000000000005
 /quan-tri-he-thong/quan-tri-tai-khoan/e0000000-0000-4000-8000-000000000005/edit
+/kiem-soat-va-danh-gia/xep-hang-csdl/hoi-dong-tham-dinh/them-moi
+/kiem-soat-va-danh-gia/xep-hang-csdl/hoi-dong-tham-dinh/m10-phien-06/chinh-sua
+/kiem-soat-va-danh-gia/xep-hang-csdl/hoi-dong-tham-dinh/m10-phien-02
+/kiem-soat-va-danh-gia/xep-hang-csdl/hoi-dong-tham-dinh/m10-phien-05
+/kiem-soat-va-danh-gia/xep-hang-csdl/hoi-dong-tham-dinh/m10-phien-03

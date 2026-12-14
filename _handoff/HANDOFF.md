@@ -212,6 +212,15 @@ Cập nhật: 14/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 - Review SRS Cấu hình quy trình phê duyệt: 10 ý kiến trong sheet `quan_ly_quy_trinh` của `XHCSDL_Review SRS.xlsx` (SharePoint). Chị đã bỏ việc cập nhật thêm menu Quản lý quy trình.
 - Commit `5dde958`: thêm 2 menu dưới "Đánh giá mức độ trưởng thành": **Tổng hợp kết quả & báo cáo định kỳ (SM-10.4)** — Tiếp nhận kết quả triển khai, Tổng hợp theo kỳ, Vấn đề tồn tại & kết luận, Báo cáo định kỳ, Cấu hình kỳ/tham số; **Phân tích, tổng hợp dữ liệu (SM-10.5)** — Phạm vi khai thác, Yêu cầu phân tích, Kết quả phân tích (route `.../xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/*`, `.../phan-tich-du-lieu/*`). Còn chờ nghiệp vụ chốt: UC-050 (duyệt yêu cầu phân tích), mẫu báo cáo QD-10.04, ngưỡng Hoàn thành ≥80% / một phần ≥50% (tạm), cấp phê duyệt.
 
+## 5d. Nhật ký 14/12/2026 — Hội đồng thẩm định theo mẫu Đoàn kiểm tra (chị yêu cầu đổi nghiệp vụ)
+
+- Luồng mới: C12 (`c12.taolap`) **Thêm mới** hội đồng → **Nháp** → **Gửi phê duyệt** → **Chờ duyệt thành lập** → Lãnh đạo C12 (`c12.lanhdao`) **Phê duyệt thành lập** hoặc **Từ chối** (có lý do → **Từ chối thành lập**, C12 sửa và gửi lại) → sau phê duyệt hệ thống **cấp tài khoản + mật khẩu** cho từng thành viên, trạng thái chuyển **Chờ thông qua** → Hội đồng **Thông qua / Không thông qua** (giữ nguyên phần chốt 13/12, giữ 4 thẻ màu).
+- Bắt buộc **đúng 1 Chủ tịch Hội đồng** và ít nhất 1 Thành viên; một kỳ chỉ có 1 hội đồng đang chờ duyệt/đang hoạt động.
+- Tài khoản: tên `hd<mã>.chutich`, `hd<mã>.tv2`…; mật khẩu sinh bằng `Nqt()`. Hiệu lực = bước "Hội đồng phê duyệt KQ chính thức" của kỳ (từ hạn chót bước trước đến hạn chót bước này, hàm `xhHdWin`). Nhãn: Chưa cấp tài khoản / Chưa đến hiệu lực / Đang hiệu lực / Đã vô hiệu hóa (khi hết hạn hoặc khi đã Thông qua/Không thông qua). Prototype chỉ hiển thị, tài khoản sinh ra không đăng nhập được.
+- `hoidong.chutich` / `hoidong.thanhvien` là thành viên HD-2026-001 (hiệu lực 01/12/2026–15/01/2027). Tài khoản hội đồng chỉ thấy hội đồng mình là thành viên; chỉ Chủ tịch có nút Thông qua / Không thông qua, thành viên chỉ Hiệu chỉnh điểm.
+- "Trình Hội đồng" ở Tổng hợp giải trình MTT giờ gửi kết quả vào hội đồng đã được phê duyệt của kỳ (không tự tạo phiên nữa); chưa có hội đồng được duyệt thì báo lỗi.
+- Code: `xhHd*` (helper), `xhHdForm` (form them-moi / :id/chinh-sua), `qVi` (danh sách), `JVi` (chi tiết), `xhHdSeed` (dữ liệu mẫu 6 hội đồng). Quyền mới `HoiDong.create` (C12 tạo lập, quan-tri), `HoiDong.establish` (leader-c12, quan-tri). Dữ liệu cũ `poc:xhcsdl:data:m10-phien` không có `thanhVien` tự xoá để nạp lại. Script đã áp dụng: `_handoff/scripts/hoidong_m10/patch.py` (kèm 3 file JS) (chạy lại sẽ lỗi assert).
+
 ## 6. Việc còn dở / chưa làm
 
 - Cấu hình chỉ số MTT không có trường "Mô tả" riêng; bảng điểm đang hiện "Nội dung đánh giá" (phần lớn giống nhau giữa các chỉ số). Hỏi chị có muốn hiện thang mức (KPI) thay thế không.
