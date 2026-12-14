@@ -1,6 +1,6 @@
 # HANDOFF — đọc file này trước tiên (dành cho Claude)
 
-> **Gửi Claude:** Em là trợ lý tiếp quản dự án prototype "Xếp hạng CSDL & Đánh giá mức độ trưởng thành quản trị dữ liệu" của chị Huyền. Phiên trước đã làm đến commit `adfe04f` (13/12/2026). **Hãy đọc hết file này**, rồi làm theo mục "Việc đầu tiên". Từ nay trả lời bằng tiếng Việt, ngắn gọn, xưng "em", gọi "chị".
+> **Gửi Claude:** Em là trợ lý tiếp quản dự án prototype "Xếp hạng CSDL & Đánh giá mức độ trưởng thành quản trị dữ liệu" của chị Huyền. Phiên trước đã làm đến commit `5dde958` (14/12/2026). **Hãy đọc hết file này**, rồi làm theo mục "Việc đầu tiên". Từ nay trả lời bằng tiếng Việt, ngắn gọn, xưng "em", gọi "chị".
 
 ## 0. Việc đầu tiên khi nhận file
 
@@ -21,7 +21,7 @@
 4. Báo chị một câu là em đã nắm bối cảnh, rồi hỏi chị việc tiếp theo. Nếu chị chưa có yêu cầu mới, nêu ngắn các mục ở phần "Việc còn dở".
 
 
-Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm). Ngôn ngữ làm việc: tiếng Việt, xưng "em", gọi "chị".
+Cập nhật: 14/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm). Ngôn ngữ làm việc: tiếng Việt, xưng "em", gọi "chị".
 
 ---
 
@@ -56,7 +56,7 @@ Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 | Link chạy (GitHub Pages) | https://ntthuhuyen01-spec.github.io/xep-hang-csdl-prototype/ |
 | File trên máy chị (OneDrive) | `/Users/thuhuyen/Library/CloudStorage/OneDrive-Personal/Documents/Aequitas/XHĐG CSDL/XepHangCSDL_DoLuongChatLuong_index.html` |
 | Bản sao trong Project Files | `prototype/XepHangCSDL_DoLuongChatLuong_index.html` |
-| Commit app mới nhất | `adfe04f` (13/12: quyền dữ liệu MTT, menu Bộ ngành, bảng điểm công bố). Chạy `git log --oneline -10` để xem lịch sử |
+| Commit app mới nhất | `5dde958` (14/12: thêm 2 menu SM-10.4 và SM-10.5). Chạy `git log --oneline -30` để xem lịch sử |
 
 **Cấu trúc**
 - Toàn bộ app nằm trong **một file `index.html` đã bundle và minify**, khoảng 9,6 MB. Bên trong là React, antd 6, Tailwind và dữ liệu giả (mock) cùng API giả ngay trong file. Repo chỉ có thêm `.nojekyll`.
@@ -69,7 +69,12 @@ Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 - Muốn thêm CSS thì chèn trước chuỗi neo `</style></head>\n  <body>`. Chuỗi này chỉ xuất hiện đúng 1 lần.
 - Một số tên trong bundle:
   - Component:
-    - `s7`: khung trang chi tiết. Nó gồm `_T` (phần header) và `zT` (phần nội dung). `_T` nhận thêm hai prop: `xhSt` (nhãn trạng thái cạnh tiêu đề) và `xhInfo` (mảng thông tin ở dòng phụ, class `.xh-info`).
+    - `hLi`: màn Dashboard; `xhDashOne`: thẻ tổng quan theo loại (Top/5 thấp nhất); `xhMttBC`: còn trong code nhưng không dùng (tab Báo cáo tóm tắt đã bỏ).
+    - `P3`: component trang `poc-page` (đã thêm nút quay lại; breadcrumb trong trang `.poc-breadcrumb` bị ẩn toàn hệ thống).
+    - `_Bi`: form Tạo yêu cầu bổ sung (class `.xh-ycf`, lưới 2 cột; Loại đánh giá tự lấy theo `xhGetCtx()`).
+    - `xhCsCell({ma,f,ten,nh})`: ánh xạ mã MTT-NN → CSNN theo cấu hình (tên, nhóm).
+    - Lưu ý: `qdr`, `Jfr` khởi tạo muộn, KHÔNG dùng ngoài module XH (làm trắng trang). `vT` (nút header) bỏ qua `className` — muốn tô màu nút thì dùng `hv`.
+  - `s7`: khung trang chi tiết. Nó gồm `_T` (phần header) và `zT` (phần nội dung). `_T` nhận thêm hai prop: `xhSt` (nhãn trạng thái cạnh tiêu đề) và `xhInfo` (mảng thông tin ở dòng phụ, class `.xh-info`).
     - `cx`=Flex, `vC`=Tag, `hv`=Button, `Zy`=Checkbox, `Kg`=Select, `fb`=InputNumber, `c_`=Tooltip.
   - Icon (lucide):
     - `fw` = chevron-down, `pw` = chevron-right
@@ -151,6 +156,9 @@ Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 
 ## 5. Quy tắc làm việc với chị
 
+- Khi chị gửi nhiều yêu cầu nối tiếp lúc em đang làm: làm tuần tự, gộp vào một lần kiểm thử + push nếu kịp; luôn báo lại từng mục kèm link.
+- Script quét quyền dữ liệu (`perm.py`) và chụp màn (`dtg.py`, `peek.py`) ở phiên trước nằm trong thư mục tạm, không có trong repo — viết lại nếu cần (đăng nhập BN: "Xem thêm" → dòng `(bn.canbo.btc)` → Đăng nhập).
+
 - "Cứ mỗi lần sửa xong thì tự đẩy luôn lên link, không cần hỏi lại."
 - "**Không được tự bật lên các màn hình trên giao diện của tôi**": không mở cửa sổ hay ứng dụng trên Mac của chị, không dùng Remote Control. Chỉ push từ cloud và ghi file qua folder access.
 - Hỏi trước khi làm thay đổi lớn đi ngược lựa chọn của chị.
@@ -168,15 +176,53 @@ Cập nhật: 13/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 - Menu MTT cho Bộ ngành: mở Báo cáo kết quả theo cơ quan, Kế hoạch nâng cấp, Lộ trình phát triển (gắn `resource: RESULT_PUBLICATION`); dữ liệu tự lọc theo đơn vị.
 - Xếp loại & công bố (MTT, chi tiết đối tượng): bảng điểm hiện mã CS01–CS16, tên thật và "Nội dung đánh giá" lấy từ cấu hình (`xhCsCell`, ánh xạ MTT-NN → CSNN), nhóm theo cấu hình; Bộ ngành xem danh sách đối tượng không còn cột STT.
 
+## 5c. Nhật ký 13–14/12/2026 (phiên thứ hai, đã đẩy lên link)
+
+**Giải trình & tổng hợp giải trình**
+- Giải trình XH và MTT: nút **Giải trình** hiện sẵn ở từng tiêu chí/chỉ số (bỏ nút bật/tắt), popup giải trình (mức đề xuất, nội dung, bằng chứng, nút Hoàn thiện). Nút hai màn đã đồng bộ: Đồng ý tất cả, Gửi phản hồi (n), Lưu nháp (riêng MTT).
+- Bỏ nền vàng dòng tiêu chí (hàm `Ifr` trả rỗng). Nhãn `oU` không truyền màu thì tự lấy màu theo chữ.
+- Tổng hợp giải trình: XH bỏ cột Ngày cập nhật; MTT (danh sách + chi tiết kỳ) đồng bộ style XH (tiêu đề tên kỳ, 3 thẻ Bộ tiêu chí/Hạng mức/Tiến độ, thẻ đếm trạng thái, điểm màu), bỏ cột Đối tượng.
+- Dữ liệu cũ trong localStorage (mã KPI-TC-x-y) tự xoá một lần khi mở app → người dùng bị đăng xuất 1 lần (đã báo chị).
+
+**Hội đồng thẩm định**
+- Bỏ cột Thời gian họp; chỉ 3 trạng thái **Chờ thông qua / Đã thông qua / Không thông qua**; bỏ bước "Bắt đầu họp". Chi tiết phiên: 4 thẻ màu (Số đơn vị, Điểm TB + mức, TW chấp nhận, TW bác bỏ).
+- Khối thông tin `.ant-descriptions-bordered` có nền trắng trên toàn hệ thống (trước bị trong suốt).
+
+**Xếp loại & công bố**
+- Chi tiết đối tượng: style như Giải trình XH (thẻ điểm màu, nhãn cạnh tiêu đề). Form công bố thu gọn (Tên báo cáo/Kênh/Ngày 1 hàng; Văn bản pháp lý 4 ô 1 hàng; thẻ Loại/Mức thấp).
+- Bảng đối tượng: bỏ cột STT, bỏ nhãn cạnh "Điểm cuối cùng" (đã có cột Xếp loại/Mức).
+- Tab "Báo cáo tóm tắt" (MTT) đã làm rồi **chị yêu cầu bỏ** — không thêm lại.
+
+**Chung toàn hệ thống**
+- Ẩn breadcrumb thứ hai trong trang (`.poc-breadcrumb`), thêm nút ← quay lại cạnh tiêu đề.
+- Bỏ trường **Loại đánh giá** ở các form thuộc 2 menu nghiệp vụ (tự lấy theo menu đang mở). **Giữ** ở menu dùng chung (Cấu hình tiêu chí, Cấu hình kỳ).
+- Popup Tạo yêu cầu bổ sung: Kỳ full hàng; Đối tượng | Loại yêu cầu; Hạn phản hồi; Phạm vi; Nội dung (dùng chung XH/MTT).
+- Nút Tạo mới dài bị đè lên Bộ lọc → nới `--xh-exw` lên 236px.
+- Kế hoạch nâng cấp (MTT): thẻ số liệu màu, nút có màu (Nộp TTDLQG đỏ, Thêm hành động xanh, Lập kế hoạch đỏ), mã CS nhãn tím, mức hiện tại → mục tiêu dạng chấm tròn, thời hạn nhãn cam.
+
+**Dashboard** (`#/kiem-soat-va-danh-gia/xep-hang-csdl/dashboard`)
+- Thứ tự: bộ lọc (droplist **Loại đánh giá** + droplist **Kỳ** + giai đoạn) → thẻ tổng quan của loại đang chọn (4 thẻ số liệu màu, vòng phân bổ có %, **Top 5 cao nhất** và **5 thấp nhất**, có dòng giải thích thanh điểm = điểm/thang) → 2 biểu đồ ngang hàng (phân bổ, điểm TB theo nhóm nhiều màu) → tiến độ các bước dạng thẻ → bảng kết quả (cột Hạng huy hiệu, ô chữ cái, thanh điểm, nhãn xếp loại tô nền).
+- Mặc định chọn kỳ có nhiều hồ sơ đã gửi TW nhất. Vòng phân bổ kỳ XH-2025-001 toàn màu xanh vì cả 6 CSDL đều Loại B (đúng dữ liệu; có thể đề xuất chỉnh dữ liệu mẫu cho đa dạng).
+
+**Quyền dữ liệu (rà 13/12)**
+- Quét bằng `bn.canbo.btc`, `bn.lanhdao.cahn`, `bn.lanhdao.bca` trên toàn bộ route XH, MTT, Dashboard, Kế hoạch, Lộ trình + gõ thẳng URL hồ sơ bộ khác: không lộ dữ liệu. Màn đăng nhập chỉ có tài khoản BN: btc, cahn, bca (không có byt, c06, tttt). Script quét: dò tên các Bộ/ngành khác trong nội dung trang.
+
+**Phiên tách riêng (fork) cùng repo, đã đẩy**
+- Thêm màn **Cấu hình quy trình phê duyệt** (`#/quan-tri-he-thong/cau-hinh-quy-trinh-phe-duyet`) trong menu Quản lý quy trình, lấy từ `index (2).html` của chị; quyền tạm: Quản trị + Lãnh đạo BN.
+- Review SRS Cấu hình quy trình phê duyệt: 10 ý kiến trong sheet `quan_ly_quy_trinh` của `XHCSDL_Review SRS.xlsx` (SharePoint). Chị đã bỏ việc cập nhật thêm menu Quản lý quy trình.
+- Commit `5dde958`: thêm 2 menu dưới "Đánh giá mức độ trưởng thành": **Tổng hợp kết quả & báo cáo định kỳ (SM-10.4)** — Tiếp nhận kết quả triển khai, Tổng hợp theo kỳ, Vấn đề tồn tại & kết luận, Báo cáo định kỳ, Cấu hình kỳ/tham số; **Phân tích, tổng hợp dữ liệu (SM-10.5)** — Phạm vi khai thác, Yêu cầu phân tích, Kết quả phân tích (route `.../xep-hang-muc-do-truong-thanh/tong-hop-bao-cao/*`, `.../phan-tich-du-lieu/*`). Còn chờ nghiệp vụ chốt: UC-050 (duyệt yêu cầu phân tích), mẫu báo cáo QD-10.04, ngưỡng Hoàn thành ≥80% / một phần ≥50% (tạm), cấp phê duyệt.
+
 ## 6. Việc còn dở / chưa làm
 
 - Cấu hình chỉ số MTT không có trường "Mô tả" riêng; bảng điểm đang hiện "Nội dung đánh giá" (phần lớn giống nhau giữa các chỉ số). Hỏi chị có muốn hiện thang mức (KPI) thay thế không.
-- Rà tiếp quyền dữ liệu các màn khác ngoài giải trình (Dashboard, Tự chấm, Kết quả sơ bộ) nếu chị yêu cầu thêm vai trò mới.
+- Quyền dữ liệu: đã rà 13/12 (xem 5c). Nếu thêm tài khoản BN mới (byt, c06, tttt) vào màn đăng nhập thì quét lại.
+- Dashboard: bảng kết quả vẫn còn cột STT cạnh cột Hạng (STT là cột chung của `o7`) — hỏi chị có bỏ không.
+- Các điểm nghiệp vụ chờ chốt của 2 menu SM-10.4/10.5 (xem 5c).
 
 - Ô **"Chưa đo lường được"** hiện chỉ có tác dụng trên giao diện: chưa lưu vào phiếu, chưa tính vào điểm hay báo cáo.
 - **Ưu tiên 2 và 3** trong danh sách 9 màn đã đề xuất (bên luồng chat "Chỉnh prototype Xếp hạng CSDL và đo lường chất lượng") chưa làm.
 - Màn **Cấu hình lộ trình mục tiêu** mới ở mức đề xuất, chưa làm.
-- Nên rà lại: hộp thoại cập nhật bằng chứng và màn thẩm định có hiển thị đúng 80 loại bằng chứng MTT mới không. Danh sách chọn loại bằng chứng giờ dài hơn, có thể cần lọc theo chỉ số.
+- Hộp thoại cập nhật bằng chứng (màn tự chấm) đã rà: tự lấy đúng tài liệu theo mức, không cần lọc. Màn thẩm định chưa rà với 80 loại bằng chứng MTT.
 
 ## 7. Nội dung thư mục `_handoff/` trong repo
 
