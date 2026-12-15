@@ -261,3 +261,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 ### Ghi chú (15/12, chiều muộn) – Bảng hành động KH & popup tiến độ
 - Bảng "Kế hoạch cải thiện" (KH chi tiết) và `xhKhTb` (3 chỗ): Mức mục tiêu chọn bằng drop list; mỗi hành động là 1 dòng con (rowSpan cột Chỉ số/Mức mục tiêu); Thời hạn/Chủ trì/Nguồn lực/Chỉ số đầu ra điền sẵn từ `XHM_LIB`, sửa được (lưu vào `ov[maHD]`). Chỉ sửa khi KH ở trạng thái Nháp / chế độ sửa.
 - Tab "Theo dõi tiến độ": bỏ dấu cộng mở rộng; thêm cột "Chi tiết" (icon mắt) mở popup danh sách hành động của chỉ số.
+
+### Ghi chú (15/12, tối) – Báo cáo tóm tắt tự đề xuất; gộp chỉ số đầu ra
+- Tab Báo cáo tóm tắt của phiếu tự chấm MTT (khi được chấm/sửa): `xhBcGy` sinh gợi ý Phần I (đánh giá chung), II (điểm mạnh/hạn chế) từ mức từng chỉ số; Phần III tự tạo `keHoachDs` = mỗi chỉ số < 5 lên 1 mức, hành động theo `XHM_LIB` (`xhKhMk`). `xhBcAuto` gộp vào báo cáo; cờ `_tu[field]` = còn tự đề xuất (tự cập nhật theo điểm), sửa tay thì thành false. Nút "Đề xuất lại" đặt lại tất cả cờ. Lưu nháp/Trình dùng báo cáo đã gộp.
+- Bảng hành động (`xhKhTb` 3 chỗ + KH chi tiết): cột Chỉ số đầu ra gộp 1 ô/chỉ số = "CSxx đạt mức <mục tiêu>"; sửa được (xhKhTb: `row.dauRa`; KH: `ov._.dauRa`).
