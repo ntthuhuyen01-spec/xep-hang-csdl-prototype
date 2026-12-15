@@ -248,3 +248,11 @@ Cập nhật: 14/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 | `_handoff/scripts/p5645.py` | Script đã tách bảng của văn bản 5645 từ bản text của file docx (tham khảo) |
 
 Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công khai, nhưng không ảnh hưởng đến app.
+
+## 5e. Nhật ký 15/12/2026 — Kế hoạch nâng cấp theo Danh mục hành động cải thiện (chị chốt 6 điểm)
+
+- Quản lý danh mục: thêm 3 danh mục `LOAI_HANH_DONG` (5 loại, cột Khuôn trạng thái), `TRANG_THAI_HANH_DONG` (19 trạng thái, cột Sàn/Biên độ), `HANH_DONG_CAI_THIEN` (110 hành động thư viện v0.2, cột Chỉ số/Bậc/Loại/Tháng; di chuột lên tên xem mô tả). Cột thêm qua `xhDmCols(ma)`. Store danh mục cũ trong localStorage tự xoá 1 lần để nạp lại.
+- Dữ liệu thư viện: `XHM_LIB` (110 hành động, kèm `bd` = liên kết PM bản đồ), `XHM_LOAI` (khuôn trạng thái + sàn/biên độ), `XHM_RB` (ràng buộc liên chỉ số). Nguồn: `danh-muc-hanh-dong/DanhMuc_HanhDong_CaiThien_16ChiSo_v0.2.xlsx` trong Project Files.
+- Kế hoạch: mỗi phần tử `k.hanhDong` giờ là 1 chỉ số (mức hiện tại → mục tiêu, `maHd` = các mã hành động). Tab "Kế hoạch cải thiện" liệt kê đủ 16 chỉ số; khi Nháp bấm nút mức 0–5 để chọn mục tiêu, hành động/thời hạn/chủ trì/nguồn lực tự hiện. Cảnh báo Mục VI.5 (3 chỉ số thấp nhất) và ràng buộc V.2.2.b; Nộp TTDLQG bị chặn nếu thiếu VI.5. Bỏ nút Thêm hành động, cột Thao tác, hộp thoại cập nhật tiến độ tay.
+- Tab "Theo dõi tiến độ": trạng thái hành động giả lập như lấy từ PM bản đồ (`xhmBdTt`, theo ngày hiện tại và hash), tiến độ = sàn + biên độ × %; chỉ số = trung bình theo tháng (`xhmCt`); Mức theo tiến độ (chưa thẩm định). Thẻ: Chỉ số cải thiện, Hành động hoàn thành, Trễ hạn, Tiến độ chung (trọng số tháng, `xhmTienDo`).
+- Key lưu kế hoạch đổi `xhMttKeHoach_v3` (dữ liệu mẫu sinh lại).
