@@ -257,3 +257,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Tab "Theo dõi tiến độ": trạng thái hành động giả lập như lấy từ PM bản đồ (`xhmBdTt`, theo ngày hiện tại và hash), tiến độ = sàn + biên độ × %; chỉ số = trung bình theo tháng (`xhmCt`); Mức theo tiến độ (chưa thẩm định). Thẻ: Chỉ số cải thiện, Hành động hoàn thành, Trễ hạn, Tiến độ chung (trọng số tháng, `xhmTienDo`).
 - Key lưu kế hoạch đổi `xhMttKeHoach_v3` (dữ liệu mẫu sinh lại).
 - (15/12, chiều) Bảng Kế hoạch cải thiện dùng chung `xhKhTb` (tab Báo cáo của phiếu tự chấm, màn xem báo cáo, Phần 4 Báo cáo kết quả theo cơ quan) chuyển sang kiểu mới: 16 chỉ số, bấm nút mức 0–5, hành động/thời hạn/chủ trì/nguồn lực/chỉ số đầu ra lấy từ `XHM_LIB`; dòng cũ nhập tự do (không có chỉ số) hiện ở khối "Hành động nhập tự do trước đây". Bảng cũ giữ tên `xhKhTbOld` (dùng khi bộ tiêu chí không phải CSxx). `xhBcHd` gợi ý mặc định = 3 chỉ số thấp nhất + chỉ số tác động lớn nhất. Lập kế hoạch nâng cấp lấy mức mục tiêu từ `baoCao.keHoachDs` của phiếu nếu có.
+
+### Ghi chú (15/12, chiều muộn) – Bảng hành động KH & popup tiến độ
+- Bảng "Kế hoạch cải thiện" (KH chi tiết) và `xhKhTb` (3 chỗ): Mức mục tiêu chọn bằng drop list; mỗi hành động là 1 dòng con (rowSpan cột Chỉ số/Mức mục tiêu); Thời hạn/Chủ trì/Nguồn lực/Chỉ số đầu ra điền sẵn từ `XHM_LIB`, sửa được (lưu vào `ov[maHD]`). Chỉ sửa khi KH ở trạng thái Nháp / chế độ sửa.
+- Tab "Theo dõi tiến độ": bỏ dấu cộng mở rộng; thêm cột "Chi tiết" (icon mắt) mở popup danh sách hành động của chỉ số.
