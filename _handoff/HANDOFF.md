@@ -268,3 +268,9 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - (15/12 tối) Bỏ nhãn "Tự đề xuất" và ghi chú tự đề xuất ở tab Báo cáo. Bảng hành động: Chủ trì gộp 1 ô/chỉ số, mặc định = tên cơ quan (prop `dv`; xhKhTb lưu `row.ctDv`, KH lưu `ov._.chuTri`); cột cuối đổi thành "Sản phẩm/bằng chứng đầu ra" theo từng hành động (`XHM_LIB.sp`, sửa qua ov `sp`).
 - (15/12 tối) Kế hoạch nâng cấp: bỏ nút "Lập kế hoạch". Kế hoạch tự tạo cho mọi kết quả đã gửi (`xhmUseKh` bổ sung kế hoạch còn thiếu, trạng thái Nháp); bảng hành động lấy từ Phần IV báo cáo kết quả (`xhmP4` → `xhBcHd(s0.hd)` của `xhMttBaoCao_v1`). Khóa lưu đổi thành `xhMttKeHoach_v4`. Sửa được khi chưa Hoàn thành (`canSua`); nút Nộp chỉ khi Nháp (`laNhap`).
 - Tệp đính kèm báo cáo tóm tắt: `xhTepBox`, bắt buộc ≥1 tệp khi trình (fKt). Lộ trình: block `xhmKhung` (thẻ M1–M6), bỏ block Mục tiêu quốc gia; popup chi tiết theo nhóm năng lực.
+
+## 5f. Dữ liệu demo theo từng bước (15/12/2026, tối)
+
+- Chị yêu cầu dữ liệu demo: mỗi loại đánh giá, **mỗi bước 1 kỳ riêng** (chị chọn), phạm vi chỉ Bộ Tài chính, hồ sơ nằm ở trạng thái chờ thực hiện của bước, đã điền sẵn (kể cả bằng chứng) nhưng chưa nộp. XH: 12 kỳ `KXH-DEMO-02..13`; MTT: 14 kỳ `KMT-DEMO-02..16`. Danh sách bước, tài khoản, link: `_handoff/DEMO.md`.
+- Toàn bộ dữ liệu nằm trong 1 khối `<script id="xh-demo-seed">` (bản ghi có `_demo` = giờ cập nhật, mã chứa `DEMO`); nạp qua móc `window.xhDemo` trong hàm seed (`igt`) và tự chèn vào localStorage đã có (cờ `xhDemo_v`). `window.xhDemoSkip` giữ Báo cáo theo cơ quan/Kế hoạch nâng cấp chỉ sinh cho kỳ demo B16.
+- **Xoá sau demo**: `python3 _handoff/scripts/demo_remove.py` → commit + push (thay khối demo bằng khối dọn localStorage). Sinh lại dữ liệu: `_handoff/scripts/demo_gen/` (chạy `dump.py` trên bản không có demo để lấy `/tmp/w/ls.json`, rồi `build.py`).
