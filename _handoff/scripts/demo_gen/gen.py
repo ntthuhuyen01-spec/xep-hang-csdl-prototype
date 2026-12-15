@@ -2,7 +2,7 @@ import json, copy, datetime as dt
 d=json.load(open('/tmp/w/ls.json'))
 P='poc:xhcsdl:data:'
 def L(e): return json.loads(d[P+e])
-STAMP='2026-12-15T22:07'   # giờ cập nhật dữ liệu demo (giờ VN)
+STAMP='2026-12-15T22:43'   # giờ cập nhật dữ liệu demo (giờ VN)
 TAG={'_demo':STAMP}
 OUT={}
 def add(ent,rec):
@@ -28,7 +28,7 @@ def mk_ky(loai, n, ten_buoc, cur_stt, tpl_id):
     g=stages(t['giaiDoan'],D0,cur_stt)
     dts=XH_DT if xh else MTT_DT
     t.update(id=kid, ma=f"{'KXH' if xh else 'KMT'}-DEMO-{n:02d}",
-        ten=f"[DEMO] {'XH' if xh else 'MTT'} B{n:02d} · {ten_buoc} – Bộ Tài chính",
+        ten=f"[DEMO] {'Kỳ xếp hạng CSDL' if xh else 'Kỳ đánh giá mức độ trưởng thành QTDL'} – Bộ Tài chính",
         nam=2026, moTa=f"Dữ liệu demo (cập nhật {STAMP.replace('T',' ')}): hồ sơ của Bộ Tài chính đang chờ thực hiện ở bước «{ten_buoc}». Xoá sau buổi demo.",
         ngayBatDau=g[0]['hanChot'], ngayKetThuc=g[-1]['hanChot'], hanChotDuLieu=g[-1]['hanChot'],
         doiTuong=list(dts), giaiDoan=g,

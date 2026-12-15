@@ -1,8 +1,8 @@
 # Dữ liệu demo theo từng bước (Bộ Tài chính)
 
-Cập nhật lúc **2026-12-15 22:07 (giờ Việt Nam)**. Mỗi bước là 1 kỳ riêng, phạm vi chỉ Bộ Tài chính (XH: CSDL quốc gia về đăng ký doanh nghiệp; bước giải trình XH dùng CSDL ngân sách nhà nước vì màn này chạy trên dữ liệu mẫu cũ). Hồ sơ nằm ở trạng thái chờ thực hiện, đã điền sẵn, **chưa nộp**.
+Cập nhật lúc **2026-12-15 22:43 (giờ Việt Nam)**. Mỗi bước là 1 kỳ riêng, phạm vi chỉ Bộ Tài chính (XH: CSDL quốc gia về đăng ký doanh nghiệp; bước giải trình XH dùng CSDL ngân sách nhà nước vì màn này chạy trên dữ liệu mẫu cũ). Hồ sơ nằm ở trạng thái chờ thực hiện, đã điền sẵn, **chưa nộp**.
 
-Nhận biết: tên kỳ bắt đầu `[DEMO]`, mã kỳ `KXH-DEMO-nn` / `KMT-DEMO-nn`, mọi bản ghi có trường `_demo` (= giờ cập nhật) hoặc mã chứa `DEMO`.
+Nhận biết: tên kỳ `[DEMO] Kỳ xếp hạng CSDL – Bộ Tài chính` / `[DEMO] Kỳ đánh giá mức độ trưởng thành QTDL – Bộ Tài chính` (giống nhau giữa các bước), phân biệt bằng mã kỳ `KXH-DEMO-nn` / `KMT-DEMO-nn` với nn = số bước ở bảng dưới, mọi bản ghi có trường `_demo` (= giờ cập nhật) hoặc mã chứa `DEMO`.
 
 Link gốc: https://ntthuhuyen01-spec.github.io/xep-hang-csdl-prototype/ (ghép phần `#/...` ở cột Link). Nếu không thấy kỳ [DEMO]: Cmd+Shift+R; dữ liệu demo tự nạp thêm vào dữ liệu đã lưu trong trình duyệt, không cần xoá dữ liệu trang.
 
