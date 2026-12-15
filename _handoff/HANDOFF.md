@@ -248,3 +248,43 @@ Cập nhật: 14/12/2026. Người dùng: chị Huyền (BA/chủ sản phẩm).
 | `_handoff/scripts/p5645.py` | Script đã tách bảng của văn bản 5645 từ bản text của file docx (tham khảo) |
 
 Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công khai, nhưng không ảnh hưởng đến app.
+
+## 8. Phiên 15/12/2026 — tóm tắt
+
+Commit đã đẩy, từ cũ đến mới. Sau mỗi lần đẩy, bản `index.html` đều được chép ra `~/Downloads/xep-hang-csdl-prototype.html` (file độc lập chị mở trực tiếp).
+
+| Commit | Nội dung |
+|---|---|
+| `e955254` | Bỏ thanh gạt "Cho phép N/A" ở form và danh sách Nhóm tiêu chí, form Tiêu chí, form Bộ tiêu chí. Bỏ dòng phụ dưới tiêu đề Phần 5 báo cáo cơ quan |
+| `e963878` | Phần 5 Lộ trình dài hạn: đổi "Mốc rà soát" thành "Giai đoạn"; dưới tiêu đề hiện "Giai đoạn từ – đến", tự tính theo các năm đã nhập (helper `xhLtRows`, `xhLtRange`) |
+| `fcc4e59` | Phần 4 Đề xuất hành động dùng bảng Kế hoạch cải thiện (`xhKhTb`, helper `xhBcHd`). Lộ trình phát triển bỏ dòng ghi chú "Mục tiêu chung…" |
+| `053ac02`, `08541f0` | Tiêu đề Phần 1–5 và "Đề xuất ưu tiên" chữ đỏ `#b91c1c`, đậm, không có vạch dọc (chị không muốn vạch dọc trước tiêu đề) |
+| `630923f` | Dashboard: bỏ ô chữ cái đầu trước tên đơn vị |
+| `e1f3666` | Form thêm mới/chỉnh sửa kỳ chia 4 nhóm có tiêu đề màu (helper `xhKySec`): Thông tin chung (gồm Loại đánh giá), Cấu hình áp dụng, Thời gian, Lịch giai đoạn |
+| `0fa8e0d` | Tự chấm MTT: mọi vi phạm ràng buộc (Chặn, Cảnh báo, Gắn cờ) đều chặn Trình lãnh đạo; Lưu nháp vẫn cho phép (chị đã chọn cách này) |
+| `bb64732` | Tính điểm và tổng hợp: ẩn nút "Hoàn thành chấm" khi đối tượng đã ở trạng thái Đã chấm |
+| `32e6578` | Đoàn kiểm tra: sửa trắng trang (React #185, lặp vô hạn ở `lBi`) với mọi tài khoản `doan.*`. Cho đăng nhập bằng tài khoản thành viên đoàn đã sinh (`doan.<n>.<i>`) |
+| `3e8267f` | Hội đồng thẩm định: cho đăng nhập bằng tài khoản thành viên đã sinh (`hd<mã>.chutich`, `hd<mã>.tvN`), có kiểm tra hiệu lực và báo rõ lý do khi bị chặn |
+| `115ff25` | Kỳ K-MTT-2027-1 chỉ còn Bộ Tài chính (DV-BO-BTC), để chị test trọn luồng. Có script chạy một lần để dọn dữ liệu cũ trong trình duyệt (cờ `xhMig_kmtt2027_btc_v1`) |
+| `a986e86` | Tài khoản Hội đồng của kỳ K-MTT-2027-1 luôn có hiệu lực trong ngày hiện tại (`xhHdTestKy`) |
+| `44cf630` | Hội đồng thẩm định: kỳ không có dữ liệu khiếu nại (m09) thì lấy các phiếu tự chấm Đã gửi (TW) làm dòng điểm (`xhHdDongKy`). Hội đồng đã tạo trước mà trống điểm thì tự bổ sung khi mở chi tiết |
+
+### Cách đăng nhập bằng tài khoản sinh ra (giả lập, không có máy chủ thật)
+
+- `/auth/login`: tài khoản không có trong danh sách người dùng demo thì tra tiếp thành viên đoàn (`m07-doan`) qua `xhDoanLogin`, rồi thành viên Hội đồng (`m10-phien`) qua `xhHdLogin`, đọc trực tiếp từ localStorage.
+- Kiểm tra `matKhauTam`. Tạo người dùng TEAM_LEADER/TEAM_MEMBER hoặc HOI_DONG, id `doan-tk-…` hoặc `hd-tk-…`.
+- **Quyền:** `cgt` gọi `xhRoleAlias` để ánh xạ tài khoản sinh sang tài khoản demo cùng vai trò:
+  - Đoàn: `doan.truongdoan.1` hoặc `doan.thanhvien.1`.
+  - Hội đồng: `hoidong.chutich` hoặc `hoidong.thanhvien`.
+- `session.role` vẫn giữ tên đăng nhập thật để kiểm tra đúng thành viên.
+- **Tên người thao tác:** `dgt` lấy `hoTen` của thành viên.
+- **Đoàn:** chỉ đăng nhập được khi đoàn Đã duyệt thành lập hoặc Đang thực hiện.
+- **Hội đồng:** theo `xhHdAcc`, tức phải đang trong thời gian hiệu lực và Hội đồng chưa kết thúc.
+
+### Việc còn để ngỏ sau phiên này
+
+- Bảng "Danh sách đơn vị" ở màn chi tiết kỳ tự chấm hiện trống trong Playwright chạy ngầm, kể cả với kỳ có sẵn trong seed. Có vẻ do môi trường thử chứ không phải lỗi app; chị chưa báo lỗi này.
+- Tài khoản Hội đồng của kỳ K-MTT-2027-1 hiệu lực "hôm nay → hôm nay" chỉ để test. Khi chị test xong thì nên bỏ `xhHdTestKy` (hỏi chị trước).
+- Kỳ K-MTT-2027-1 chỉ có Bộ Tài chính, cũng là để test. Hỏi chị trước khi trả lại đủ 7 đơn vị.
+- Dòng điểm Hội đồng lấy từ phiếu "Đã gửi (TW)": cột "Sau khiếu nại" dùng điểm thẩm định TW nếu có, nếu chưa có thì lấy điểm tự chấm.
+- Script thử của phiên (`doan.py`, `doan2.py`, `menu.py`, `hd.py`, `hdd.py`, `btc*.py`) nằm ở scratchpad tạm, sẽ mất. Muốn dùng lại thì viết lại theo mẫu `_handoff/scripts/lib.py`.
