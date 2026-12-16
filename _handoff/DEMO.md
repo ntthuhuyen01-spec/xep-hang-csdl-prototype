@@ -51,3 +51,6 @@ Chạy `python3 _handoff/scripts/demo_remove.py` ở gốc repo rồi commit + p
 - Hai móc nhỏ `window.xhDemo` (lúc nạp dữ liệu mẫu) và `window.xhDemoSkip` (Báo cáo theo cơ quan/Kế hoạch) tự vô hiệu khi không còn khối demo.
 
 Script sinh dữ liệu: `_handoff/scripts/demo_gen/` (gen.py, steps.py, demo.js, build.py).
+
+## Bổ sung 16/12/2026 09:00 – bộ ngành đang giải trình (MTT)
+Kỳ KMT-DEMO-12 (màn Giải trình kết quả theo yêu cầu) có thêm 5 đơn vị ngoài Bộ Tài chính: Bộ Công an, Bộ Y tế, UBND TP Hà Nội ở trạng thái **Đang phản hồi** (đã lưu nháp 1–2 chỉ số đề xuất), Bộ Tư pháp và UBND TP Hồ Chí Minh ở trạng thái **YC Bộ/Ngành phản hồi** (chưa giải trình). Hạn 24/12/2026. Mở đối tượng (nút xem) → bảng chỉ số có nút **Giải trình** từng dòng, và các nút Đồng ý tất cả / Lưu nháp / Gửi phản hồi. Đăng nhập superadmin thấy cả 6 đơn vị; bn.lanhdao.bca chỉ thấy Bộ Công an; bn.canbo.btc chỉ thấy Bộ Tài chính. Mã bản ghi: m09-dt-demo-12-1 … -5 (được demo_remove.py xoá cùng các dữ liệu demo khác).

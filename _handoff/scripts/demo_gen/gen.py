@@ -2,7 +2,7 @@ import json, copy, datetime as dt
 d=json.load(open('/tmp/w/ls.json'))
 P='poc:xhcsdl:data:'
 def L(e): return json.loads(d[P+e])
-STAMP='2026-12-15T22:43'   # giờ cập nhật dữ liệu demo (giờ VN)
+STAMP='2026-12-16T09:00'   # giờ cập nhật dữ liệu demo (giờ VN)
 TAG={'_demo':STAMP}
 OUT={}
 def add(ent,rec):

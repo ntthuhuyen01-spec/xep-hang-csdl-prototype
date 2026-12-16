@@ -159,7 +159,26 @@ def m11(k,xh,tc,tw,cuoi,bang):
 def mtt_after(k):
     submitted(k); td_ky(k,'dot-tinh-diem-so-bo-approved',daCham=k['doiTuong'],dangCham=[],nguoiGui=C12,ngayGui='2026-12-13T15:00:00',nguoiDuyet=C12LD,ngayDuyet='2026-12-13T17:00:00'); td_kq(k,'m06-tw-da-cham')
 T='K-MTT-2026-1'
-k=mk_ky('MTT_QTDL',12,'Chấp thuận / khiếu nại',10,T); mtt_after(k); m09(k,'kn-dang')
+def m09_them(k):
+    kid='m09-ky-demo-'+k['id'][-2:]
+    base=[r for r in OUT['m09-doi-tuong'] if r['kyId']==kid][0]['chiSo']
+    ND={2:'Bộ đã ban hành quy chế quản trị dữ liệu, đề nghị giữ mức tự đánh giá.',5:'Đã kiện toàn bộ phận đầu mối quản trị dữ liệu (Quyết định kèm theo).',8:'Đã chuẩn hoá danh mục dùng chung theo hướng dẫn của Trung tâm.',11:'Quy trình sao lưu, phục hồi dữ liệu đã được diễn tập tháng 11/2026.',13:'Đã kết nối, chia sẻ dữ liệu qua Nền tảng NDXP với 5 đơn vị.'}
+    DS=[('DV-BO-BCA','Bộ Công an','kn-dang',[5,13],'Nguyễn Văn Bình'),('DV-BO-BYT','Bộ Y tế','kn-dang',[2],'Ngô Thị Lan'),
+        ('DV-BO-BTP','Bộ Tư pháp','kn-yc',[],None),('DV-DP-HN','UBND Thành phố Hà Nội','kn-dang',[8,11],'Trần Quang Huy'),('DV-DP-HCM','UBND Thành phố Hồ Chí Minh','kn-yc',[],None)]
+    for j,(ma,ten,tt,dx,ng) in enumerate(DS,1):
+        cs=[]
+        for c in base:
+            n=int(c['ma'][-2:]); t=max(1,min(5,c['tuCham']+((n+j)%3==0)-((n*j)%5==0))); w=t-1 if (n+2*j)%4==0 and t>1 else t
+            if n in dx and w==t: w=t-1
+            x={'ma':c['ma'],'ten':c['ten'],'nhom':c['nhom'],'tuCham':t,'tw':w,'deXuat':None,'noiDung':'','bangChung':[]}
+            if n in dx: x.update(deXuat=t,noiDung=ND[n],bangChung=[f'GiaiTrinh_CS{n:02d}_{ma[-3:]}.pdf (520 KB)'])
+            cs.append(x)
+        tc=avg([c['tuCham'] for c in cs]); tw=avg([c['tw'] for c in cs]); dxv=avg([c['deXuat'] if c['deXuat'] is not None else c['tw'] for c in cs])
+        ls=[{'thoiGian':'2026-12-14T08:30:00','nguoi':'Lê Thị Hạnh','thaoTac':'Gửi kết quả sơ bộ cho Bộ, ngành'}]
+        if tt=='kn-dang': ls.append({'thoiGian':'2026-12-15T09:30:00','nguoi':ng,'thaoTac':'Lưu nháp khiếu nại'})
+        add('m09-doi-tuong',{'id':f'm09-dt-demo-{k["id"][-2:]}-{j}','kyId':kid,'boNganh':ten,'doiTuong':ten,'diemTuCham':tc,'diemTW':tw,'diemDeXuat':dxv if dx else tw,
+            'diemSau':None,'trangThai':tt,'han':'2026-12-24','soLan':0,'vanBanKy':None,'chiSo':cs,'lichSu':ls})
+k=mk_ky('MTT_QTDL',12,'Chấp thuận / khiếu nại',10,T); mtt_after(k); m09(k,'kn-dang'); m09_them(k)
 k=mk_ky('MTT_QTDL',13,'Xem xét khiếu nại',11,T); mtt_after(k); m09(k,'kn-gui',ketLuan=True)
 k=mk_ky('MTT_QTDL',14,'Trình Hội đồng',12,T); mtt_after(k); kid,tc,tw,dx=m09(k,'kn-chap-nhan','Đã duyệt',ketLuan=True); hoidong(k,kid,tc,dx,False)
 k=mk_ky('MTT_QTDL',15,'Hội đồng phê duyệt KQ chính thức',13,T); mtt_after(k); kid,tc,tw,dx=m09(k,'kn-chap-nhan','Đã duyệt',{'thoiGianHop':'2026-12-18T09:00:00','ghiChu':'Họp thẩm định kết quả sau giải trình – dữ liệu demo','maPhien':'HD-DEMO-15'},ketLuan=True); hoidong(k,kid,tc,dx,True)
