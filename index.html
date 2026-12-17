@@ -764,7 +764,7 @@ var DL_TT_VD={MOI:{t:`Mới`,c:`default`},DA_KET_LUAN:{t:`Đã kết luận`,c:`
 var DL_TT_DUYET={DU_THAO:{t:`Dự thảo`,c:`default`},CHO_DUYET:{t:`Chờ phê duyệt`,c:`gold`},DA_PHAT_HANH:{t:`Đã phát hành`,c:`green`},TU_CHOI:{t:`Bị từ chối`,c:`red`},HET_HIEU_LUC:{t:`Hết hiệu lực`,c:`default`}};
 var DL_TT_YC={MOI:{t:`Mới tiếp nhận`,c:`default`},DANG_THUC_HIEN:{t:`Đang thực hiện`,c:`blue`},HOAN_THANH:{t:`Hoàn thành`,c:`green`}};
 var DL_TT_KY={DANG_MO:{t:`Đang tiếp nhận`,c:`blue`},DANG_TONG_HOP:{t:`Đang tổng hợp`,c:`gold`},DA_DONG:{t:`Đã đóng`,c:`default`}};
-/* Cờ bật/tắt menu SM-10.4 & SM-10.5 (14/12: tạm ẩn, route vẫn giữ). Đổi thành !0 để hiện lại. */ var XH_SHOW_SM1045=!1; var DL_P4=`/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao`,DL_P5=`/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu`;
+/* Cờ bật/tắt menu SM-10.4 & SM-10.5 (14/12: tạm ẩn, route vẫn giữ). Đổi thành !0 để hiện lại. */ var XH_SHOW_SM1045=!0; var DL_P4=`/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/tong-hop-bao-cao`,DL_P5=`/kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu`;
 
 function dlRoleCq(role){let r=String(role||``);if(!/^bn\./.test(r))return null;return /btc$/.test(r)?`Bộ Tài chính`:/bca$/.test(r)?`Bộ Công an`:/cahn$/.test(r)?`Công an TP Hà Nội`:/c06$/.test(r)?`Bộ Công an`:`Bộ Tài chính`}
 function dlSess(){let{session:ss}=YC(),role=ss?.role,cq=dlRoleCq(role),ld=/lanhdao/.test(String(role||``));let ten=cq?(ld?`Lê Minh Quang`:`Trần Thị Mai`)+` (${cq})`:`Nguyễn Văn Hùng (TTDLQG)`;return{laBo:!!cq,cq,ld,ten,tw:!cq}}
