@@ -274,3 +274,5 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Chị yêu cầu dữ liệu demo: mỗi loại đánh giá, **mỗi bước 1 kỳ riêng** (chị chọn), phạm vi chỉ Bộ Tài chính, hồ sơ nằm ở trạng thái chờ thực hiện của bước, đã điền sẵn (kể cả bằng chứng) nhưng chưa nộp. XH: 12 kỳ `KXH-DEMO-02..13`; MTT: 14 kỳ `KMT-DEMO-02..16`. Danh sách bước, tài khoản, link: `_handoff/DEMO.md`.
 - Toàn bộ dữ liệu nằm trong 1 khối `<script id="xh-demo-seed">` (bản ghi có `_demo` = giờ cập nhật, mã chứa `DEMO`); nạp qua móc `window.xhDemo` trong hàm seed (`igt`) và tự chèn vào localStorage đã có (cờ `xhDemo_v`). `window.xhDemoSkip` giữ Báo cáo theo cơ quan/Kế hoạch nâng cấp chỉ sinh cho kỳ demo B16.
 - **Xoá sau demo**: `python3 _handoff/scripts/demo_remove.py` → commit + push (thay khối demo bằng khối dọn localStorage). Sinh lại dữ liệu: `_handoff/scripts/demo_gen/` (chạy `dump.py` trên bản không có demo để lấy `/tmp/w/ls.json`, rồi `build.py`).
+
+> 17/12/2026: đã gỡ dữ liệu demo theo yêu cầu (chạy demo_remove.py). index.html còn khối `xh-demo-cleanup` để tự xoá bản ghi demo còn lưu trong localStorage của trình duyệt. Script tạo lại demo vẫn ở `_handoff/scripts/demo_gen/`.
