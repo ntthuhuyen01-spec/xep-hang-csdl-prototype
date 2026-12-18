@@ -276,3 +276,9 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - **Xoá sau demo**: `python3 _handoff/scripts/demo_remove.py` → commit + push (thay khối demo bằng khối dọn localStorage). Sinh lại dữ liệu: `_handoff/scripts/demo_gen/` (chạy `dump.py` trên bản không có demo để lấy `/tmp/w/ls.json`, rồi `build.py`).
 
 > 17/12/2026: đã gỡ dữ liệu demo theo yêu cầu (chạy demo_remove.py). index.html còn khối `xh-demo-cleanup` để tự xoá bản ghi demo còn lưu trong localStorage của trình duyệt. Script tạo lại demo vẫn ở `_handoff/scripts/demo_gen/`.
+
+## 5e. Nhật ký 18/12/2026 — SM-10.4: phiếu kê khai theo 5 nhóm lĩnh vực
+
+- Chị chốt: phiếu báo cáo của bộ, ngành, địa phương kê khai theo **5 nhóm lĩnh vực** (Tuân thủ, Chất lượng dữ liệu, Kết nối – chia sẻ, An toàn – bảo mật, Khai thác giá trị), không dùng 20 tiêu chí DL01.
+- Tuân thủ, Kết nối – chia sẻ, An toàn – bảo mật: tình trạng tự fill từ CMP-05, kết luận INS-14 tự gắn; địa phương chọn Thống nhất/Giải trình. Chất lượng, Khai thác giá trị và cột Mô tả: địa phương nhập. Có bảng Tồn tại, vướng mắc, kiến nghị.
+- Code: `DL_NH5`, `dlTcFill`, `dlTcView`, `dlKqForm2`, `dlThTc` (tab "Theo lĩnh vực" ở Tổng hợp theo kỳ); `dlCalcTh` thêm `lv`. Khoá lưu đổi `dlKetQuaTrienKhai_v2`, `dlTongHopKy_v2`. Script: `_handoff/scripts/sm104_nhom5/patch.py` (chạy lại sẽ lỗi assert).
