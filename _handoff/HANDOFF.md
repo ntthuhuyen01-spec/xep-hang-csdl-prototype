@@ -283,3 +283,10 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Tuân thủ, Kết nối – chia sẻ, An toàn – bảo mật: tình trạng tự fill từ CMP-05, kết luận INS-14 tự gắn; địa phương chọn Thống nhất/Giải trình. Chất lượng, Khai thác giá trị và cột Mô tả: địa phương nhập. Có bảng Tồn tại, vướng mắc, kiến nghị.
 - Code: `DL_NH5`, `dlTcFill`, `dlTcView`, `dlKqForm2`, `dlThTc` (tab "Theo lĩnh vực" ở Tổng hợp theo kỳ); `dlCalcTh` thêm `lv`. Khoá lưu đổi `dlKetQuaTrienKhai_v2`, `dlTongHopKy_v2`. Script: `_handoff/scripts/sm104_nhom5/patch.py` (chạy lại sẽ lỗi assert).
 - (18/12) Mỗi đơn vị chỉ có **một báo cáo/kỳ**: danh sách Tiếp nhận chỉ hiện báo cáo của đơn vị (ẩn bản ghi nguồn STR/CMP/DPS/INS và SKKN); kết quả nguồn hiện trong chi tiết báo cáo ("Kết quả từ nghiệp vụ nguồn đã gắn vào báo cáo", `dlSrcOf`), cột "Dữ liệu trong báo cáo" (`dlSrcTags`); chặn kê khai trùng kỳ; `dlCalcTh` chỉ tính báo cáo đơn vị. Script `p2.py`, `p3.py`.
+
+## 5g. Nhật ký 21/12/2026 — Bằng chứng Bộ, ngành ở màn C12 chấm lại + popup xem trước
+
+- Phiếu thẩm định / phiếu kiểm tra / phiếu chấm sơ bộ (`Qzi`, dùng chung XH và MTT): dưới tên từng tiêu chí/chỉ số hiện "Bằng chứng Bộ, ngành (n)" với các tệp **trong phiên bản đã gửi TW** (`e.pb.bangChung`); hồ sơ chưa gửi thì không hiện. Component `xhBcList`, meta `xhBcMeta`.
+- Bấm tệp → popup xem trước (`window.xhBcPv`, script `#xh-bc-preview`, CSS `.xh-pv-*`): Mở tab mới, Tải xuống, Esc/bấm nền để đóng. Tệp thật người dùng tải lên ở màn tự chấm được giữ trong IndexedDB `xhBcFiles` (theo id bằng chứng) và xem đúng tệp (PDF/ảnh). Bằng chứng mẫu (không có tệp thật, kể cả docx/xlsx/png) được dựng thành PDF minh hoạ 1 trang (canvas → JPEG → PDF, có dấu mờ "DỮ LIỆU MẪU").
+- Màn tự chấm (popup Bằng chứng): tên tệp bấm được để xem trước.
+- Script: `_handoff/scripts/bc_preview/patch.py` (+ `pv.js`, `pv.css`; chạy lại sẽ lỗi assert).
