@@ -337,3 +337,10 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Lưu ở `xhMttBaoCao_v1`: khóa `KY:<id kỳ>` là trạng thái kỳ, khóa `<id phiếu>` là nội dung báo cáo. `xhBcRec` vẫn trả `trangThai`, `ngayGui` (lấy theo kỳ) cho màn Kế hoạch nâng cấp.
 - Dữ liệu mẫu: phiếu tự chấm Đà Nẵng kỳ KMT-2026-002 đổi từ Từ chối duyệt sang Đã gửi (`xhBoSungDn` sửa cả trình duyệt cũ). Kế hoạch nâng cấp mẫu chỉ tạo cho kỳ 2025.
 - Script `_handoff/scripts/mtt_bc_duyet/p2_ca_ky.py`, `bc2.js`.
+
+### Cập nhật 23/12/2026 (bản 3, chị Huyền làm rõ): báo cáo là do C12 lập để gửi cơ quan
+
+- Điều kiện trình cả kỳ chỉ là C12 đã tạo xong báo cáo cho mọi cơ quan trong kỳ, **không phụ thuộc phiếu tự chấm**. Thay cho mức "Chưa có kết quả" ở bản 2 (đã bỏ).
+- `xhmUseData(ca)`: `ca=true` lấy cả cơ quan chưa có số liệu chấm điểm (`co=false`, điểm hiện "—"), dùng ở màn báo cáo và Kế hoạch nâng cấp. Gửi cả kỳ thì mọi cơ quan đều có kế hoạch.
+- Phiếu tự chấm mẫu của Đà Nẵng kỳ KMT-2026-002 đã trả về Từ chối duyệt như trước bản 2.
+- Script `_handoff/scripts/mtt_bc_duyet/p3_c12_lap.py`.
