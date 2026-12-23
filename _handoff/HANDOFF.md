@@ -322,3 +322,10 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Chỉ cơ quan chủ kế hoạch sửa và nộp, chỉ khi Nháp hoặc bị yêu cầu chỉnh sửa. `c12.taolap`, `c12.thamdinh` chỉ yêu cầu chỉnh sửa; `c12.lanhdao` chỉ xem; `superadmin` làm được các thao tác nhưng vẫn bị khóa theo trạng thái. Báo cáo hoàn thành chỉ bấm được khi mọi hành động đạt 100%. Mỗi lần ghi đều đọc lại trạng thái đã lưu.
 - Đăng xuất dùng `xhXoaPhien()`: giữ `xhMttKeHoach_*`, `xhMttBaoCao_*` để tài khoản đăng nhập sau thấy đúng trạng thái. Kế hoạch mẫu sinh từ toàn bộ kết quả (`tat`), khóa lưu đổi `xhMttKeHoach_v5`.
 - Mã nguồn đã áp dụng (tham khảo): `_handoff/scripts/mtt_kh_trang_thai/`.
+
+### Cập nhật 23/12/2026 (bản 2, chị Huyền chốt): lãnh đạo cơ quan duyệt kế hoạch nâng cấp
+
+- Thay cho luồng ở mục trên và quyết định "không có bước duyệt" cũ. Kế hoạch tự tạo (Nháp) khi báo cáo kết quả ở trạng thái Đã gửi cơ quan, lấy từ Phần 4 của báo cáo; không có nút tạo.
+- Nháp → Chờ lãnh đạo cơ quan duyệt (`CHO_DUYET`) → tự chuyển cán bộ C12, Đã gửi TTDLQG – đang thực hiện → Hoàn thành. C12 không duyệt.
+- `bn.canbo.*` sửa, trình, rút lại; `bn.lanhdao.*` phê duyệt hoặc từ chối (`TU_CHOI`, bắt buộc lý do), không sửa nội dung. C12 yêu cầu chỉnh sửa thì bản sửa cũng qua lãnh đạo duyệt lại. Từ chối kèm lý do và duyệt lại là đề xuất, chờ chị xác nhận.
+- Hạn gửi: trước ngày 31/01 năm tiếp theo (QĐ 5645, Mục VI.5). Khóa lưu `xhMttKeHoach_v6`. Script `p2_duyet.py`, `kh2.js`.
