@@ -299,3 +299,11 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Yêu cầu: Dự thảo → Chờ duyệt → Đang tổng hợp → Đã có kết quả; Từ chối (bắt buộc lý do, sửa và gửi lại cùng mã); Rút lại; chỉ xóa Dự thảo. Kết quả chỉ sinh từ nút "Đồng bộ", không có bước duyệt; chia sẻ cho đơn vị phải có căn cứ.
 - Vai trò mới "Cán bộ tổng hợp, báo cáo C12" (`c12.tonghop`); danh mục mới `DM_TAI_SAN_DU_LIEU`. `ptBoSung` bổ sung bản ghi mới vào localStorage cũ, không xóa dữ liệu đã nhập.
 - Script: `_handoff/scripts/sm105_yeu_cau_pt/` (`patch.py`, `pt.js`, `pt.css`; chạy lại sẽ lỗi assert).
+
+## Cập nhật 23/12/2026: Lãnh đạo C12 duyệt báo cáo kết quả theo cơ quan
+
+- Màn `bao-cao-ket-qua` (MTT). Luồng: Bản nháp → Chờ lãnh đạo duyệt → Đã duyệt, chờ gửi → Đã gửi cơ quan. Lãnh đạo từ chối phải nhập lý do, cán bộ sửa rồi trình lại; người trình được rút lại khi chưa duyệt.
+- `c12.taolap`, `c12.thamdinh` soạn, trình, gửi; `c12.lanhdao` duyệt hoặc từ chối; tài khoản bộ, ngành chỉ thấy báo cáo đã gửi; `superadmin` làm được mọi bước.
+- Lưu ở localStorage `xhMttBaoCao_v1`. Báo cáo UBND TP Hà Nội kỳ KMT-2026-002 mặc định ở trạng thái chờ duyệt (`xhBcMac`).
+- Mã nguồn đã áp dụng (tham khảo): `_handoff/scripts/mtt_bc_duyet/`.
+- Chị Huyền dặn 23/12: chỉ cập nhật git, không ghi đè file trên máy chị.
