@@ -315,3 +315,10 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Lưu ở localStorage `xhMttBaoCao_v1`. Báo cáo UBND TP Hà Nội kỳ KMT-2026-002 mặc định ở trạng thái chờ duyệt (`xhBcMac`).
 - Mã nguồn đã áp dụng (tham khảo): `_handoff/scripts/mtt_bc_duyet/`.
 - Chị Huyền dặn 23/12: chỉ cập nhật git, không ghi đè file trên máy chị.
+
+## Cập nhật 23/12/2026: Kế hoạch nâng cấp, trạng thái và quyền thao tác
+
+- Luồng: Nháp → Đã nộp – đang thực hiện → Hoàn thành. Nhánh: Đã nộp → TTDLQG yêu cầu chỉnh sửa (`YEU_CAU_SUA`, bắt buộc lý do) → cơ quan sửa, nộp lại. Không có bước duyệt.
+- Chỉ cơ quan chủ kế hoạch sửa và nộp, chỉ khi Nháp hoặc bị yêu cầu chỉnh sửa. `c12.taolap`, `c12.thamdinh` chỉ yêu cầu chỉnh sửa; `c12.lanhdao` chỉ xem; `superadmin` làm được các thao tác nhưng vẫn bị khóa theo trạng thái. Báo cáo hoàn thành chỉ bấm được khi mọi hành động đạt 100%. Mỗi lần ghi đều đọc lại trạng thái đã lưu.
+- Đăng xuất dùng `xhXoaPhien()`: giữ `xhMttKeHoach_*`, `xhMttBaoCao_*` để tài khoản đăng nhập sau thấy đúng trạng thái. Kế hoạch mẫu sinh từ toàn bộ kết quả (`tat`), khóa lưu đổi `xhMttKeHoach_v5`.
+- Mã nguồn đã áp dụng (tham khảo): `_handoff/scripts/mtt_kh_trang_thai/`.
