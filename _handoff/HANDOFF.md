@@ -350,3 +350,10 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Bỏ trạng thái `YEU_CAU_SUA`, nút "Yêu cầu chỉnh sửa" của C12 và nút "Báo cáo hoàn thành". Sau khi gửi TTDLQG không vai trò nào sửa được.
 - `xhKhTuDong(k)` chạy mỗi lần nạp kế hoạch: mọi hành động đạt 100% theo PM bản đồ tiến độ thì tự chuyển Hoàn thành và ghi lịch sử (người thực hiện: Hệ thống); bản lưu cũ đã gửi rồi mở ra sửa thì trả về Đã gửi TTDLQG. Khóa lưu vẫn `xhMttKeHoach_v6`.
 - Bước cán bộ sửa, lãnh đạo cơ quan duyệt hoặc từ chối kèm lý do giữ nguyên. Script `p3_khoa_han.py`.
+
+### Cập nhật 23/12/2026: Tổng hợp kết quả giải trình (MTT), màn chi tiết 1 bộ, ngành
+
+- Thêm tab "Bảng điểm chi tiết (Toàn bộ)" đủ 16 chỉ số theo 3 nhóm năng lực; bố cục, style lấy màn tương ứng của Xếp hạng CSDL làm chuẩn. Tab "Lịch sử thao tác" giữ lại.
+- Tên, nhóm, trọng số chỉ số lấy từ cấu hình bộ chỉ số. Điểm nhóm = trung bình cộng các chỉ số trong nhóm (thang 0–5). Nhãn M1–M6 theo `xhmMa`.
+- Kết luận Chấp nhận/Bác bỏ và nội dung phản hồi nằm ở dòng mở rộng dưới từng chỉ số trong tab Tóm tắt; luồng xử lý không đổi.
+- Component `xhTh*` đặt trước `LVi`. Script `_handoff/scripts/mtt_th_giai_trinh/`.
