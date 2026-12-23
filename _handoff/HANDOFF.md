@@ -299,6 +299,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Yêu cầu: Dự thảo → Chờ duyệt → Đang tổng hợp → Đã có kết quả; Từ chối (bắt buộc lý do, sửa và gửi lại cùng mã); Rút lại; chỉ xóa Dự thảo. Kết quả chỉ sinh từ nút "Đồng bộ", không có bước duyệt; chia sẻ cho đơn vị phải có căn cứ.
 - Vai trò mới "Cán bộ tổng hợp, báo cáo C12" (`c12.tonghop`); danh mục mới `DM_TAI_SAN_DU_LIEU`. `ptBoSung` bổ sung bản ghi mới vào localStorage cũ, không xóa dữ liệu đã nhập.
 - Script: `_handoff/scripts/sm105_yeu_cau_pt/` (`patch.py`, `pt.js`, `pt.css`; chạy lại sẽ lỗi assert).
+- (23/12) Thêm trường bắt buộc "Đơn vị của người yêu cầu" (`donViYC`, chọn từ danh mục Đơn vị) ở form và chi tiết Yêu cầu phân tích. Script `p2_don_vi.py`.
 
 ## Cập nhật 23/12/2026: Lãnh đạo C12 duyệt báo cáo kết quả theo cơ quan
 
