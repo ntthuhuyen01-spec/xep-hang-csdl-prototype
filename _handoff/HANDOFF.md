@@ -291,3 +291,11 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Màn tự chấm (popup Bằng chứng): tên tệp bấm được để xem trước.
 - Script: `_handoff/scripts/bc_preview/patch.py` (+ `pv.js`, `pv.css`; chạy lại sẽ lỗi assert).
 - (21/12) Chị chốt **bằng chứng tự chấm chỉ nhận .pdf**: `HP=[PDF]`, Dragger popup bằng chứng `accept=.pdf`, dữ liệu mẫu `HKt=[pdf]`; khối `#xh-mig-bc-pdf` (cờ `xhMig_bc_pdf_v1`) đổi đuôi `_minh_chung.docx/xlsx/png` → `.pdf` trong localStorage cũ. Script `_handoff/scripts/bc_pdf/patch.py`. Tệp đính kèm báo cáo tóm tắt (`xhTep`) và giải trình chưa đổi.
+
+## 5h. Nhật ký 23/12/2026 — SM-10.5 theo file "index (1).html"
+
+- Chị yêu cầu chỉ lấy **nghiệp vụ** của file, giữ giao diện hiện tại; chỉ cập nhật git. Phần SM-10.4 trong file cũng khác bản hiện tại nhưng **chưa áp dụng** (chưa được yêu cầu).
+- Menu nhóm đổi tên "Quản lý yêu cầu phân tích" (Yêu cầu phân tích, Kết quả phân tích); bỏ menu "Phạm vi dữ liệu được khai thác" (route còn).
+- Yêu cầu: Dự thảo → Chờ duyệt → Đang tổng hợp → Đã có kết quả; Từ chối (bắt buộc lý do, sửa và gửi lại cùng mã); Rút lại; chỉ xóa Dự thảo. Kết quả chỉ sinh từ nút "Đồng bộ", không có bước duyệt; chia sẻ cho đơn vị phải có căn cứ.
+- Vai trò mới "Cán bộ tổng hợp, báo cáo C12" (`c12.tonghop`); danh mục mới `DM_TAI_SAN_DU_LIEU`. `ptBoSung` bổ sung bản ghi mới vào localStorage cũ, không xóa dữ liệu đã nhập.
+- Script: `_handoff/scripts/sm105_yeu_cau_pt/` (`patch.py`, `pt.js`, `pt.css`; chạy lại sẽ lỗi assert).
