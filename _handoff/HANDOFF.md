@@ -344,3 +344,9 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - `xhmUseData(ca)`: `ca=true` lấy cả cơ quan chưa có số liệu chấm điểm (`co=false`, điểm hiện "—"), dùng ở màn báo cáo và Kế hoạch nâng cấp. Gửi cả kỳ thì mọi cơ quan đều có kế hoạch.
 - Phiếu tự chấm mẫu của Đà Nẵng kỳ KMT-2026-002 đã trả về Từ chối duyệt như trước bản 2.
 - Script `_handoff/scripts/mtt_bc_duyet/p3_c12_lap.py`.
+
+### Cập nhật 23/12/2026 (bản 3, chị Huyền chốt): kế hoạch đã gửi TTDLQG thì khóa hẳn
+
+- Bỏ trạng thái `YEU_CAU_SUA`, nút "Yêu cầu chỉnh sửa" của C12 và nút "Báo cáo hoàn thành". Sau khi gửi TTDLQG không vai trò nào sửa được.
+- `xhKhTuDong(k)` chạy mỗi lần nạp kế hoạch: mọi hành động đạt 100% theo PM bản đồ tiến độ thì tự chuyển Hoàn thành và ghi lịch sử (người thực hiện: Hệ thống); bản lưu cũ đã gửi rồi mở ra sửa thì trả về Đã gửi TTDLQG. Khóa lưu vẫn `xhMttKeHoach_v6`.
+- Bước cán bộ sửa, lãnh đạo cơ quan duyệt hoặc từ chối kèm lý do giữ nguyên. Script `p3_khoa_han.py`.
