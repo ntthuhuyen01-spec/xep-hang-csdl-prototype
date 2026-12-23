@@ -357,3 +357,9 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Tên, nhóm, trọng số chỉ số lấy từ cấu hình bộ chỉ số. Điểm nhóm = trung bình cộng các chỉ số trong nhóm (thang 0–5). Nhãn M1–M6 theo `xhmMa`.
 - Kết luận Chấp nhận/Bác bỏ và nội dung phản hồi nằm ở dòng mở rộng dưới từng chỉ số trong tab Tóm tắt; luồng xử lý không đổi.
 - Component `xhTh*` đặt trước `LVi`. Script `_handoff/scripts/mtt_th_giai_trinh/`.
+
+## Cập nhật 23/12/2026: tệp bằng chứng của đơn vị ở mọi bảng điểm MTT
+
+- Sau bước đơn vị nộp phiếu, mọi bảng điểm MTT đều hiện tệp bằng chứng tự chấm dưới tên chỉ số, bấm để xem trước (`xhBcList`, `xhBcPv`). Bổ sung ở: phiếu tự chấm và các màn phiên bản, Giải trình, Tổng hợp giải trình (2 bảng và hộp chi tiết), Hội đồng thẩm định (nút "Xem bằng chứng" theo đơn vị), Xếp loại và công bố, Báo cáo kết quả (Phần 2). Màn thẩm định, kiểm tra thực địa, kết quả sơ bộ đã có từ trước.
+- `xhBcNop()` tìm phiên bản đã gửi TW của phiếu: đúng kỳ, không có thì cùng năm, khớp theo tên đơn vị. Đơn vị chỉ có trong dữ liệu mẫu giải trình, công bố thì sinh tệp mẫu `CSxx_<viết tắt>_minh_chung.pdf`.
+- Script `_handoff/scripts/mtt_bang_chung/`.
