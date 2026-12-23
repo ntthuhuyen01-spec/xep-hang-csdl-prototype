@@ -305,6 +305,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
   - Form yêu cầu: "Đơn vị yêu cầu" (từ Quản trị đơn vị) đứng trước "Lãnh đạo yêu cầu" (droplist tài khoản vai trò lãnh đạo của đơn vị, `lanhDaoTk`). Thêm 29 tài khoản `bn.lanhdao.*` làm dữ liệu cho droplist, không hiện ở màn đăng nhập.
   - Chia sẻ kết quả (`ptQuyenKq`): C12 chia sẻ cho mọi cơ quan; lãnh đạo cơ quan được C12 chia sẻ trực tiếp chia sẻ tiếp cho đơn vị con và/hoặc tài khoản cụ thể (cơ quan mình, đơn vị con); người nhận ở tầng này chỉ xem. Chia sẻ cho đơn vị = tài khoản lãnh đạo của đơn vị xem được. Lượt chia sẻ có `tuDv` là do bộ, ngành chia sẻ, `taiKhoan` là chia sẻ cho tài khoản.
   - Chị chốt (23/12): lãnh đạo bộ, ngành chia sẻ thì **Đơn vị nhận bắt buộc** (có cả cơ quan mình), Tài khoản nhận không bắt buộc và chỉ gồm tài khoản thuộc đơn vị đã chọn; chỉ chọn cơ quan mình thì phải chọn tài khoản. Script `p5_don_vi_nhan.py`.
+  - Chị chốt (23/12): bộ, ngành chia sẻ chỉ có hình thức "Trong hệ thống"; các hình thức khác chỉ C12 chọn được. Script `p6_hinh_thuc.py`.
   - Quyền mới `DataAnalysisResult.read`: tài khoản bộ, ngành, địa phương luôn thấy menu Kết quả phân tích; chưa được chia sẻ thì hiện khung trống. `ptBoSung2` bổ sung quyền, tài khoản vào localStorage cũ.
 
 ## Cập nhật 23/12/2026: Lãnh đạo C12 duyệt báo cáo kết quả theo cơ quan
