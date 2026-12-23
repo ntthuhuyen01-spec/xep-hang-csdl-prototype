@@ -300,6 +300,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Vai trò mới "Cán bộ tổng hợp, báo cáo C12" (`c12.tonghop`); danh mục mới `DM_TAI_SAN_DU_LIEU`. `ptBoSung` bổ sung bản ghi mới vào localStorage cũ, không xóa dữ liệu đã nhập.
 - Script: `_handoff/scripts/sm105_yeu_cau_pt/` (`patch.py`, `pt.js`, `pt.css`; chạy lại sẽ lỗi assert).
 - (23/12) Thêm trường bắt buộc "Đơn vị của người yêu cầu" (`donViYC`, chọn từ danh mục Đơn vị) ở form và chi tiết Yêu cầu phân tích. Script `p2_don_vi.py`.
+- (23/12) Bảng Yêu cầu phân tích thêm cột "Người yêu cầu", "Đơn vị của người yêu cầu"; ô tìm kiếm tìm được theo 2 cột này. Script `p3_cot_bang.py`.
 
 ## Cập nhật 23/12/2026: Lãnh đạo C12 duyệt báo cáo kết quả theo cơ quan
 
