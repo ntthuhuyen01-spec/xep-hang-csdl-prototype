@@ -329,3 +329,11 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Nháp → Chờ lãnh đạo cơ quan duyệt (`CHO_DUYET`) → tự chuyển cán bộ C12, Đã gửi TTDLQG – đang thực hiện → Hoàn thành. C12 không duyệt.
 - `bn.canbo.*` sửa, trình, rút lại; `bn.lanhdao.*` phê duyệt hoặc từ chối (`TU_CHOI`, bắt buộc lý do), không sửa nội dung. C12 yêu cầu chỉnh sửa thì bản sửa cũng qua lãnh đạo duyệt lại. Từ chối kèm lý do và duyệt lại là đề xuất, chờ chị xác nhận.
 - Hạn gửi: trước ngày 31/01 năm tiếp theo (QĐ 5645, Mục VI.5). Khóa lưu `xhMttKeHoach_v6`. Script `p2_duyet.py`, `kh2.js`.
+
+### Cập nhật 23/12/2026 (bản 2, chị Huyền chốt): duyệt báo cáo kết quả theo cả kỳ
+
+- Thay cho luồng duyệt từng báo cáo. Một kỳ có một trạng thái; trình, duyệt, từ chối, gửi cơ quan đều làm một lần cho cả kỳ. Còn cơ quan chưa tạo xong báo cáo thì khóa nút trình.
+- Từng báo cáo chỉ có mức độ soạn: Đang soạn, Đã tạo xong (cán bộ bấm "Hoàn thành báo cáo"), Cần chỉnh sửa (lãnh đạo chỉ ra khi từ chối), Chưa có kết quả (cơ quan chưa gửi phiếu tự chấm). Cách đánh dấu xong và chọn báo cáo cần sửa là đề xuất, chờ chị xác nhận.
+- Lưu ở `xhMttBaoCao_v1`: khóa `KY:<id kỳ>` là trạng thái kỳ, khóa `<id phiếu>` là nội dung báo cáo. `xhBcRec` vẫn trả `trangThai`, `ngayGui` (lấy theo kỳ) cho màn Kế hoạch nâng cấp.
+- Dữ liệu mẫu: phiếu tự chấm Đà Nẵng kỳ KMT-2026-002 đổi từ Từ chối duyệt sang Đã gửi (`xhBoSungDn` sửa cả trình duyệt cũ). Kế hoạch nâng cấp mẫu chỉ tạo cho kỳ 2025.
+- Script `_handoff/scripts/mtt_bc_duyet/p2_ca_ky.py`, `bc2.js`.
