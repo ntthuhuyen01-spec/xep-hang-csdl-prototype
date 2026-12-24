@@ -1,0 +1,75 @@
+.bc-trang{display:flex;flex-direction:column;gap:12px;min-width:0}
+.bc-trang .xhm-tiles>.pt-tile{flex:1 1 104px}
+.bc-dau{min-width:0}
+.bc-dau-tt{display:inline-flex;gap:6px;margin-left:10px;vertical-align:middle}
+.bc-dau-tt .ant-tag{margin:0;font-weight:500}
+.bc-hop,.bc-khung{background:#fff;border:1px solid rgba(17,24,39,.11);border-radius:8px;padding:16px;min-width:0}
+.bc-hop .bc-hop{border:0;padding:0}
+.bc-hop-dau{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.bc-hop-ten{font-weight:600;font-size:15px}
+.bc-loc{margin-bottom:12px}
+.bc-loc-them{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:12px}
+.bc-trang-so{display:flex;justify-content:flex-end;margin-top:16px}
+.bc-tac{display:flex;justify-content:center;align-items:center;gap:2px;white-space:nowrap}
+.bc-trang .dl-info-v{white-space:normal}
+/* lop tien ich con thieu trong ban git, chi ap trong man SM-10.4 va hop thoai */
+:where(.bc-trang,.ant-modal) .order-first{order:-9999}
+:where(.bc-trang,.ant-modal) .my-1\.5{margin-top:.375rem;margin-bottom:.375rem}
+:where(.bc-trang,.ant-modal) .my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+:where(.bc-trang,.ant-modal) .\!mt-4{margin-top:1rem!important}
+:where(.bc-trang,.ant-modal) .ml-5{margin-left:1.25rem}
+:where(.bc-trang,.ant-modal) .\!h-5{height:1.25rem!important}
+:where(.bc-trang,.ant-modal) .h-\[70vh\]{height:70vh}
+:where(.bc-trang,.ant-modal) .max-h-\[260px\]{max-height:260px}
+:where(.bc-trang,.ant-modal) .max-h-\[60vh\]{max-height:60vh}
+:where(.bc-trang,.ant-modal) .\!w-5{width:1.25rem!important}
+:where(.bc-trang,.ant-modal) .w-\[210px\]{width:210px}
+:where(.bc-trang,.ant-modal) .w-\[250px\]{width:250px}
+:where(.bc-trang,.ant-modal) .w-\[260px\]{width:260px}
+:where(.bc-trang,.ant-modal) .list-none{list-style-type:none}
+:where(.bc-trang,.ant-modal) .auto-cols-\[minmax\(92px\,1fr\)\]{grid-auto-columns:minmax(92px,1fr)}
+:where(.bc-trang,.ant-modal) .\!border-red-200{--tw-border-opacity:1!important;border-color:rgb(254 202 202/var(--tw-border-opacity,1))!important}
+:where(.bc-trang,.ant-modal) .border-line-soft{border-color:#1118270f}
+:where(.bc-trang,.ant-modal) .\!bg-red-50{--tw-bg-opacity:1!important;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))!important}
+:where(.bc-trang,.ant-modal) .px-10{padding-left:2.5rem;padding-right:2.5rem}
+:where(.bc-trang,.ant-modal) .text-\[16px\]{font-size:16px}
+:where(.bc-trang,.ant-modal) .\!text-red-900{--tw-text-opacity:1!important;color:rgb(127 29 29/var(--tw-text-opacity,1))!important}
+:where(.bc-trang,.ant-modal) .text-ink{--tw-text-opacity:1;color:rgb(47 47 47/var(--tw-text-opacity,1))}
+:where(.bc-trang,.ant-modal) .text-ink-muted{--tw-text-opacity:1;color:rgb(105 105 105/var(--tw-text-opacity,1))}
+:where(.bc-trang,.ant-modal) .shadow-card{--tw-shadow:0 1px 2px #1018280a, 0 1px 3px #1018280f;--tw-shadow-colored:0 1px 2px var(--tw-shadow-color), 0 1px 3px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000), var(--tw-ring-shadow,0 0 #0000), var(--tw-shadow)}
+:where(.bc-trang,.ant-modal) .\[\&\>svg\]\:h-5>svg{height:1.25rem}
+:where(.bc-trang,.ant-modal) .\[\&\>svg\]\:h-\[14px\]>svg{height:14px}
+:where(.bc-trang,.ant-modal) .\[\&\>svg\]\:w-5>svg{width:1.25rem}
+:where(.bc-trang,.ant-modal) .\[\&\>svg\]\:w-\[14px\]>svg{width:14px}
+:where(.bc-trang,.ant-modal) .\[\&\>td\]\:\!bg-blue-50>td{--tw-bg-opacity:1!important;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))!important}
+:where(.bc-trang,.ant-modal) .\[\&_\.ant-modal-confirm-btns\]\:flex .ant-modal-confirm-btns{display:flex}
+:where(.bc-trang,.ant-modal) .\[\&_\.ant-modal-confirm-btns\]\:items-center .ant-modal-confirm-btns{align-items:center}
+:where(.bc-trang,.ant-modal) .\[\&_\.ant-modal-confirm-btns\]\:justify-end .ant-modal-confirm-btns{justify-content:flex-end}
+:where(.bc-trang,.ant-modal) .\[\&_h3\]\:mb-1\.5 h3{margin-bottom:.375rem}
+:where(.bc-trang,.ant-modal) .\[\&_h3\]\:mt-5 h3{margin-top:1.25rem}
+:where(.bc-trang,.ant-modal) .\[\&_h3\]\:text-\[14px\] h3{font-size:14px}
+:where(.bc-trang,.ant-modal) .\[\&_h3\]\:font-bold h3{font-weight:700}
+:where(.bc-trang,.ant-modal) .\[\&_h4\]\:mb-1 h4{margin-bottom:.25rem}
+:where(.bc-trang,.ant-modal) .\[\&_h4\]\:mt-3 h4{margin-top:.75rem}
+:where(.bc-trang,.ant-modal) .\[\&_h4\]\:text-\[13px\] h4{font-size:13px}
+:where(.bc-trang,.ant-modal) .\[\&_h4\]\:font-semibold h4{font-weight:600}
+:where(.bc-trang,.ant-modal) .\[\&_p\]\:my-1\.5 p{margin-top:.375rem;margin-bottom:.375rem}
+:where(.bc-trang,.ant-modal) .\[\&_table\]\:my-1\.5 table{margin-top:.375rem;margin-bottom:.375rem}
+:where(.bc-trang,.ant-modal) .\[\&_table\]\:w-full table{width:100%}
+:where(.bc-trang,.ant-modal) .\[\&_table\]\:border-collapse table{border-collapse:collapse}
+:where(.bc-trang,.ant-modal) .\[\&_td\:first-child\]\:\!pl-0 td:first-child{padding-left:0!important}
+:where(.bc-trang,.ant-modal) .\[\&_td\]\:border td{border-width:1px}
+:where(.bc-trang,.ant-modal) .\[\&_td\]\:border-line td{border-color:#1118271c}
+:where(.bc-trang,.ant-modal) .\[\&_td\]\:px-2 td{padding-left:.5rem;padding-right:.5rem}
+:where(.bc-trang,.ant-modal) .\[\&_td\]\:py-1 td{padding-top:.25rem;padding-bottom:.25rem}
+:where(.bc-trang,.ant-modal) .\[\&_td\]\:align-top td{vertical-align:top}
+:where(.bc-trang,.ant-modal) .\[\&_th\:first-child\]\:\!pl-0 th:first-child{padding-left:0!important}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:border th{border-width:1px}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:border-line th{border-color:#1118271c}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:\!bg-transparent th{background-color:#0000!important}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:bg-slate-50 th{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:px-2 th{padding-left:.5rem;padding-right:.5rem}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:py-1 th{padding-top:.25rem;padding-bottom:.25rem}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:text-left th{text-align:left}
+:where(.bc-trang,.ant-modal) .\[\&_th\]\:font-semibold th{font-weight:600}
+.bc-khung>.ant-alert{margin-bottom:12px}

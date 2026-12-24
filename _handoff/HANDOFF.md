@@ -363,3 +363,14 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 - Sau bước đơn vị nộp phiếu, mọi bảng điểm MTT đều hiện tệp bằng chứng tự chấm dưới tên chỉ số, bấm để xem trước (`xhBcList`, `xhBcPv`). Bổ sung ở: phiếu tự chấm và các màn phiên bản, Giải trình, Tổng hợp giải trình (2 bảng và hộp chi tiết), Hội đồng thẩm định (nút "Xem bằng chứng" theo đơn vị), Xếp loại và công bố, Báo cáo kết quả (Phần 2). Màn thẩm định, kiểm tra thực địa, kết quả sơ bộ đã có từ trước.
 - `xhBcNop()` tìm phiên bản đã gửi TW của phiếu: đúng kỳ, không có thì cùng năm, khớp theo tên đơn vị. Đơn vị chỉ có trong dữ liệu mẫu giải trình, công bố thì sinh tệp mẫu `CSxx_<viết tắt>_minh_chung.pdf`.
 - Script `_handoff/scripts/mtt_bang_chung/`.
+
+## Cập nhật 24/12/2026: gộp SM-10.4 «Tổng hợp, báo cáo định kỳ» và «Cấu hình kỳ báo cáo»
+
+- Nguồn: file "index (2).html" chị Huyền gửi. Chỉ lấy nghiệp vụ, quy trình; giao diện dùng thành phần sẵn có của bản git. Không lấy các phần khác của file.
+- Menu: «Cấu hình kỳ báo cáo» (Chức năng chung, quyền `PeriodicReport`); nhóm «Tổng hợp, báo cáo định kỳ» gồm Báo cáo đơn vị, Vấn đề tồn tại, Báo cáo định kỳ (quyền `PeriodicReportUnit`). Route dưới `/kiem-soat-va-danh-gia/xep-hang-csdl/`, màn SCR-138, 140, 141, 142, 146.
+- Nhóm cũ «Tổng hợp kết quả & báo cáo định kỳ» (5 mục, `DL_P4`) giữ nguyên, trùng mục đích với nhóm mới; chờ chị Huyền chốt ẩn hay giữ.
+- Mã: tên đều có tiền tố `BC_`, đặt trước `var bGi=`. `BC_napDuLieu()` nạp dữ liệu, trạng thái, phân quyền; `BC_napGiaoDien()` nạp phần màn hình khi mở lần đầu; `BC_manifest()` ghép vào `D1t`. Khối giao diện viết lại theo bản git: `BC_h4` tiêu đề, `BC_g4` khung, `BC_C4` ô số liệu, `BC_w4` bộ lọc, `BC_T4` bảng, `BC_D4` hộp thoại, `BC_ghi` các bước.
+- Dữ liệu lưu trong kho chung, bộ `sm10-*`. Trình duyệt có dữ liệu cũ chỉ được bổ sung (`bcBoSungKho`, `bcBoSungQuyen`), không nạp lại. Không tăng `seedVersion`.
+- Phân hệ này lấy ngày demo cố định 20/05/2027 như file nguồn. Nhắc hạn sinh khi mở chuông thông báo.
+- Thêm tài khoản `bn.canbo.bca`. Màn mới dưới `xep-hang-csdl` phải thêm cả vào danh sách `l` của sidebar cũ, nếu không sẽ bị chuyển về Dashboard.
+- Script `_handoff/scripts/sm104_tong_hop_bao_cao/`.

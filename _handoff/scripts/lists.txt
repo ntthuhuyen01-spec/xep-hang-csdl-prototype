@@ -56,3 +56,13 @@
 /kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/pham-vi-khai-thac
 /kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/yeu-cau-phan-tich
 /kiem-soat-va-danh-gia/xep-hang-muc-do-truong-thanh/phan-tich-du-lieu/ket-qua-phan-tich
+/kiem-soat-va-danh-gia/xep-hang-csdl/ky-bao-cao
+/kiem-soat-va-danh-gia/xep-hang-csdl/ky-bao-cao/KY-27-06
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-don-vi
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-don-vi/tong-hop
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-don-vi/tong-hop/KY-27-06
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-don-vi/KQ-27-001
+/kiem-soat-va-danh-gia/xep-hang-csdl/van-de-ton-tai
+/kiem-soat-va-danh-gia/xep-hang-csdl/van-de-ton-tai/VD-27-01
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-dinh-ky
+/kiem-soat-va-danh-gia/xep-hang-csdl/bao-cao-dinh-ky/BC-26-DX1
