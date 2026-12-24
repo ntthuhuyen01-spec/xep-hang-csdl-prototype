@@ -368,7 +368,7 @@ Ghi chú: thư mục `_handoff/` cũng được GitHub Pages phục vụ công k
 
 - Nguồn: file "index (2).html" chị Huyền gửi. Chỉ lấy nghiệp vụ, quy trình; giao diện dùng thành phần sẵn có của bản git. Không lấy các phần khác của file.
 - Menu: «Cấu hình kỳ báo cáo» (Chức năng chung, quyền `PeriodicReport`); nhóm «Tổng hợp, báo cáo định kỳ» gồm Báo cáo đơn vị, Vấn đề tồn tại, Báo cáo định kỳ (quyền `PeriodicReportUnit`). Route dưới `/kiem-soat-va-danh-gia/xep-hang-csdl/`, màn SCR-138, 140, 141, 142, 146.
-- Nhóm cũ «Tổng hợp kết quả & báo cáo định kỳ» (5 mục, `DL_P4`) giữ nguyên, trùng mục đích với nhóm mới; chờ chị Huyền chốt ẩn hay giữ.
+- Nhóm cũ «Tổng hợp kết quả & báo cáo định kỳ» (5 mục, `DL_P4`, `grp:bc`): chị Huyền chốt ẩn khỏi menu ngày 24/12/2026; màn và đường dẫn vẫn giữ. Script `p2_an_nhom_cu.py`.
 - Mã: tên đều có tiền tố `BC_`, đặt trước `var bGi=`. `BC_napDuLieu()` nạp dữ liệu, trạng thái, phân quyền; `BC_napGiaoDien()` nạp phần màn hình khi mở lần đầu; `BC_manifest()` ghép vào `D1t`. Khối giao diện viết lại theo bản git: `BC_h4` tiêu đề, `BC_g4` khung, `BC_C4` ô số liệu, `BC_w4` bộ lọc, `BC_T4` bảng, `BC_D4` hộp thoại, `BC_ghi` các bước.
 - Dữ liệu lưu trong kho chung, bộ `sm10-*`. Trình duyệt có dữ liệu cũ chỉ được bổ sung (`bcBoSungKho`, `bcBoSungQuyen`), không nạp lại. Không tăng `seedVersion`.
 - Phân hệ này lấy ngày demo cố định 20/05/2027 như file nguồn. Nhắc hạn sinh khi mở chuông thông báo.
